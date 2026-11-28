@@ -4568,6 +4568,642 @@
             "taskImageLink": "https://assets.tarkov.dev/669fa395c4c5c04798002497.webp"
         },
         {
+            "id": "6a763df2161e4b45b1015663",
+            "tarkovDataId": "6a763df2161e4b45b1015663",
+            "name": "熟悉的面孔……",
+            "normalizedName": "a-familiar-face",
+            "trader": {
+                "id": "58330581ace78e27b8b10cee",
+                "name": "Skier",
+                "normalizedName": "skier",
+                "imageLink": "https://assets.tarkov.dev/58330581ace78e27b8b10cee.webp"
+            },
+            "map": {
+                "id": "5704e4dad2720bb55b8b4567",
+                "name": "灯塔",
+                "normalizedName": "lighthouse"
+            },
+            "experience": 15000,
+            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/A_Familiar_Face...",
+            "minPlayerLevel": 7,
+            "taskRequirements": [],
+            "traderRequirements": [
+                {
+                    "trader": {
+                        "id": "58330581ace78e27b8b10cee",
+                        "name": "Skier",
+                        "normalizedName": "skier",
+                        "imageLink": "https://assets.tarkov.dev/58330581ace78e27b8b10cee.webp"
+                    },
+                    "requirementType": "level",
+                    "compareMethod": ">=",
+                    "value": 2
+                }
+            ],
+            "restartable": false,
+            "objectives": [
+                {
+                    "__typename": "TaskObjectiveExtract",
+                    "id": "6a763e19bd8de85aeadb9ae9",
+                    "type": "extract",
+                    "description": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "exitStatus": [
+                        "幸存",
+                        "匆匆逃离"
+                    ],
+                    "exitName": "装甲列车",
+                    "count": 1,
+                    "requiredKeys": null
+                }
+            ],
+            "failConditions": [],
+            "startRewards": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "finishRewards": {
+                "traderStanding": [],
+                "items": [
+                    {
+                        "item": {
+                            "id": "569668774bdc2da2298b4568",
+                            "name": "欧元",
+                            "normalizedName": "euros",
+                            "shortName": "欧元",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/569668774bdc2da2298b4568-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Euros"
+                        },
+                        "count": 1800,
+                        "quantity": 1800,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "69413241b1ce1e5fbb09ed0a",
+                            "name": "CENS ProFlex DX5 战术耳塞",
+                            "normalizedName": "cens-proflex-dx5-tactical-earplug",
+                            "shortName": "ProFlex",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "headphones",
+                                "wearable"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/69413241b1ce1e5fbb09ed0a-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/CENS_ProFlex_DX5_tactical_earplug"
+                        },
+                        "count": 2,
+                        "quantity": 2,
+                        "attributes": []
+                    }
+                ],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "failureOutcome": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "factionName": "Any",
+            "kappaRequired": false,
+            "lightkeeperRequired": false,
+            "taskImageLink": "https://assets.tarkov.dev/6a763df2161e4b45b1015663.webp"
+        },
+        {
+            "id": "6a763f35ce9a947b4d0918b6",
+            "tarkovDataId": "6a763f35ce9a947b4d0918b6",
+            "name": "圈地行动",
+            "normalizedName": "scope-the-clearing",
+            "trader": {
+                "id": "58330581ace78e27b8b10cee",
+                "name": "Skier",
+                "normalizedName": "skier",
+                "imageLink": "https://assets.tarkov.dev/58330581ace78e27b8b10cee.webp"
+            },
+            "map": {
+                "id": "5704e4dad2720bb55b8b4567",
+                "name": "灯塔",
+                "normalizedName": "lighthouse"
+            },
+            "experience": 15000,
+            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Scope_the_Clearing",
+            "minPlayerLevel": 7,
+            "taskRequirements": [
+                {
+                    "task": {
+                        "id": "6a763df2161e4b45b1015663",
+                        "name": "熟悉的面孔……",
+                        "normalizedName": "a-familiar-face",
+                        "taskImageLink": "https://assets.tarkov.dev/6a763df2161e4b45b1015663.webp",
+                        "trader": {
+                            "id": "58330581ace78e27b8b10cee",
+                            "name": "Skier",
+                            "normalizedName": "skier",
+                            "imageLink": "https://assets.tarkov.dev/58330581ace78e27b8b10cee.webp"
+                        }
+                    },
+                    "status": [
+                        "complete"
+                    ]
+                }
+            ],
+            "traderRequirements": [],
+            "restartable": false,
+            "objectives": [
+                {
+                    "__typename": "TaskObjectiveItem",
+                    "id": "6a763f75f576e81b8e6b8f67",
+                    "type": "plantItem",
+                    "description": "Plant the first Wi-Fi Camera at the smuggler train platform on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "items": [
+                        {
+                            "id": "5b4391a586f7745321235ab2",
+                            "name": "WIFI摄像头",
+                            "normalizedName": "wi-fi-camera",
+                            "shortName": "摄像头",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter",
+                                "specialSlot"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WI-FI_Camera"
+                        }
+                    ],
+                    "count": 1,
+                    "foundInRaid": false,
+                    "dogTagLevel": 0,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "zones": [],
+                    "requiredKeys": null
+                },
+                {
+                    "__typename": "TaskObjectiveItem",
+                    "id": "6a763f7f1ededcaf200ca692",
+                    "type": "plantItem",
+                    "description": "Plant the second Wi-Fi Camera at the smuggler train platform on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "items": [
+                        {
+                            "id": "5b4391a586f7745321235ab2",
+                            "name": "WIFI摄像头",
+                            "normalizedName": "wi-fi-camera",
+                            "shortName": "摄像头",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter",
+                                "specialSlot"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WI-FI_Camera"
+                        }
+                    ],
+                    "count": 1,
+                    "foundInRaid": false,
+                    "dogTagLevel": 0,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "zones": [],
+                    "requiredKeys": null
+                },
+                {
+                    "__typename": "TaskObjectiveItem",
+                    "id": "6a763f8ad239ab959b01b406",
+                    "type": "plantItem",
+                    "description": "Plant the third Wi-Fi Camera at the Woods transit on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "items": [
+                        {
+                            "id": "5b4391a586f7745321235ab2",
+                            "name": "WIFI摄像头",
+                            "normalizedName": "wi-fi-camera",
+                            "shortName": "摄像头",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter",
+                                "specialSlot"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5b4391a586f7745321235ab2-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WI-FI_Camera"
+                        }
+                    ],
+                    "count": 1,
+                    "foundInRaid": false,
+                    "dogTagLevel": 0,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "zones": [],
+                    "requiredKeys": null
+                }
+            ],
+            "failConditions": [],
+            "startRewards": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "finishRewards": {
+                "traderStanding": [],
+                "items": [
+                    {
+                        "item": {
+                            "id": "569668774bdc2da2298b4568",
+                            "name": "欧元",
+                            "normalizedName": "euros",
+                            "shortName": "欧元",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/569668774bdc2da2298b4568-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Euros"
+                        },
+                        "count": 1800,
+                        "quantity": 1800,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "68c2940aecc41cc5490bd40e",
+                            "name": "NL545 (GP) 5.45x39 突击步枪",
+                            "normalizedName": "custom-guns-nl545-gp-545x39-assault-rifle",
+                            "shortName": "NL545 GP",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "gun"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/68c2940aecc41cc5490bd40e-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Custom_Guns_NL545_(GP)_5.45x39_assault_rifle"
+                        },
+                        "count": 1,
+                        "quantity": 1,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "68d566b2aa07af2e14059e01",
+                            "name": "Magpul PMAG 30 GEN M3 5.45x39 30发 AK 弹匣 (FDE)",
+                            "normalizedName": "ak-74-545x39-magpul-pmag-30-gen-m3-30-round-magazine-fde",
+                            "shortName": "GEN M3",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "mods"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/68d566b2aa07af2e14059e01-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/AK-74_5.45x39_Magpul_PMAG_30_GEN_M3_30-round_magazine"
+                        },
+                        "count": 3,
+                        "quantity": 3,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "6570900858b315e8b70a8a98",
+                            "name": "5.45x39mm 7N40 弹药包（120发装）",
+                            "normalizedName": "545x39mm-7n40-ammo-pack-120-pcs",
+                            "shortName": "7N40",
+                            "width": 2,
+                            "height": 1,
+                            "types": [
+                                "ammoBox",
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/6570900858b315e8b70a8a98-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_7N40_ammo_pack_(120_pcs)"
+                        },
+                        "count": 1,
+                        "quantity": 1,
+                        "attributes": []
+                    }
+                ],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "failureOutcome": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "factionName": "Any",
+            "kappaRequired": false,
+            "lightkeeperRequired": false,
+            "taskImageLink": "https://assets.tarkov.dev/6a763f35ce9a947b4d0918b6.webp"
+        },
+        {
+            "id": "6a764462e432ba0a190a7fe9",
+            "tarkovDataId": "6a764462e432ba0a190a7fe9",
+            "name": "顺利搬迁",
+            "normalizedName": "ease-the-move",
+            "trader": {
+                "id": "5935c25fb3acc3127c3d8cd9",
+                "name": "Peacekeeper",
+                "normalizedName": "peacekeeper",
+                "imageLink": "https://assets.tarkov.dev/5935c25fb3acc3127c3d8cd9.webp"
+            },
+            "map": {
+                "id": "5704e4dad2720bb55b8b4567",
+                "name": "灯塔",
+                "normalizedName": "lighthouse"
+            },
+            "experience": 20000,
+            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ease_the_Move",
+            "minPlayerLevel": 7,
+            "taskRequirements": [
+                {
+                    "task": {
+                        "id": "6a763f35ce9a947b4d0918b6",
+                        "name": "圈地行动",
+                        "normalizedName": "scope-the-clearing",
+                        "taskImageLink": "https://assets.tarkov.dev/6a763f35ce9a947b4d0918b6.webp",
+                        "trader": {
+                            "id": "58330581ace78e27b8b10cee",
+                            "name": "Skier",
+                            "normalizedName": "skier",
+                            "imageLink": "https://assets.tarkov.dev/58330581ace78e27b8b10cee.webp"
+                        }
+                    },
+                    "status": [
+                        "complete"
+                    ]
+                }
+            ],
+            "traderRequirements": [],
+            "restartable": false,
+            "objectives": [
+                {
+                    "__typename": "TaskObjectiveMark",
+                    "id": "6a7644d7cd5859d2bae67b94",
+                    "type": "mark",
+                    "description": "Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "markerItem": {
+                        "id": "5991b51486f77447b112d44f",
+                        "name": "MS2000指示器",
+                        "normalizedName": "ms2000-marker",
+                        "shortName": "MS2000",
+                        "width": 1,
+                        "height": 1,
+                        "types": [
+                            "barter",
+                            "specialSlot"
+                        ],
+                        "iconLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-icon.webp",
+                        "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MS2000_Marker"
+                    },
+                    "zones": [],
+                    "requiredKeys": null
+                },
+                {
+                    "__typename": "TaskObjectiveMark",
+                    "id": "6a7644e7e4bd2d87892d3cfb",
+                    "type": "mark",
+                    "description": "Locate and mark the second Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "markerItem": {
+                        "id": "5991b51486f77447b112d44f",
+                        "name": "MS2000指示器",
+                        "normalizedName": "ms2000-marker",
+                        "shortName": "MS2000",
+                        "width": 1,
+                        "height": 1,
+                        "types": [
+                            "barter",
+                            "specialSlot"
+                        ],
+                        "iconLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-icon.webp",
+                        "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MS2000_Marker"
+                    },
+                    "zones": [],
+                    "requiredKeys": null
+                },
+                {
+                    "__typename": "TaskObjectiveMark",
+                    "id": "6a7644f49281c8eb4d773659",
+                    "type": "mark",
+                    "description": "Locate and mark the Rogue stash at the grotto with an MS2000 Marker on Lighthouse",
+                    "maps": [
+                        {
+                            "id": "5704e4dad2720bb55b8b4567",
+                            "name": "灯塔",
+                            "normalizedName": "lighthouse"
+                        }
+                    ],
+                    "optional": false,
+                    "markerItem": {
+                        "id": "5991b51486f77447b112d44f",
+                        "name": "MS2000指示器",
+                        "normalizedName": "ms2000-marker",
+                        "shortName": "MS2000",
+                        "width": 1,
+                        "height": 1,
+                        "types": [
+                            "barter",
+                            "specialSlot"
+                        ],
+                        "iconLink": "https://assets.tarkov.dev/5991b51486f77447b112d44f-icon.webp",
+                        "wikiLink": "https://escapefromtarkov.fandom.com/wiki/MS2000_Marker"
+                    },
+                    "zones": [],
+                    "requiredKeys": null
+                }
+            ],
+            "failConditions": [],
+            "startRewards": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "finishRewards": {
+                "traderStanding": [],
+                "items": [
+                    {
+                        "item": {
+                            "id": "5696686a4bdc2da3298b456a",
+                            "name": "美元",
+                            "normalizedName": "dollars",
+                            "shortName": "美元",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5696686a4bdc2da3298b456a-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dollars"
+                        },
+                        "count": 2000,
+                        "quantity": 2000,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "65290f395ae2ae97b80fdf2d",
+                            "name": "SIG MCX SPEAR 6.8x51突击步枪",
+                            "normalizedName": "sig-mcx-spear-68x51-assault-rifle",
+                            "shortName": "SPEAR 6.8",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "gun",
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/65290f395ae2ae97b80fdf2d-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SIG_MCX-SPEAR_6.8x51_assault_rifle"
+                        },
+                        "count": 1,
+                        "quantity": 1,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "65293c38fc460e50a509cb25",
+                            "name": "Lancer L7AWM 7.62x51 AR-10 20发弹匣",
+                            "normalizedName": "ar-10-762x51-lancer-l7awm-20-round-magazine",
+                            "shortName": "L7AWM",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "mods"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/65293c38fc460e50a509cb25-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/AR-10_7.62x51_Lancer_L7AWM_20-round_magazine"
+                        },
+                        "count": 3,
+                        "quantity": 3,
+                        "attributes": []
+                    },
+                    {
+                        "item": {
+                            "id": "67600a42b32eb5d23e0eb459",
+                            "name": "6.8x51mm SIG FMJ 弹药包（20发装）",
+                            "normalizedName": "68x51mm-sig-fmj-ammo-pack-20-pcs",
+                            "shortName": "FMJ",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "ammoBox"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/67600a42b32eb5d23e0eb459-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/6.8x51mm_SIG_FMJ_ammo_pack_(20_pcs)"
+                        },
+                        "count": 3,
+                        "quantity": 3,
+                        "attributes": []
+                    }
+                ],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "failureOutcome": {
+                "traderStanding": [],
+                "items": [],
+                "offerUnlock": [],
+                "skillLevelReward": [],
+                "traderUnlock": [],
+                "craftUnlock": [],
+                "achievement": [],
+                "customization": []
+            },
+            "factionName": "Any",
+            "kappaRequired": false,
+            "lightkeeperRequired": false,
+            "taskImageLink": "https://assets.tarkov.dev/6a764462e432ba0a190a7fe9.webp"
+        },
+        {
             "id": "596a204686f774576d4c95de",
             "tarkovDataId": "596a204686f774576d4c95de",
             "name": "卫生标准 - 2",
@@ -102769,6 +103405,296 @@
                             "bottom": 21.35
                         }
                     ],
+                    "requiredKeys": null
+                },
+                {
+                    "__typename": "TaskObjectiveItem",
+                    "id": "6a60b0d2b5ca989d33e5b7e0",
+                    "type": "giveItem",
+                    "description": "上交战局中找到的物品：任意工具",
+                    "maps": [],
+                    "optional": false,
+                    "items": [
+                        {
+                            "id": "63a0b208f444d32d6f03ea1e",
+                            "name": "Fierce Blow重击锤",
+                            "normalizedName": "fierce-blow-sledgehammer",
+                            "shortName": "重击锤",
+                            "width": 2,
+                            "height": 5,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/63a0b208f444d32d6f03ea1e-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Fierce_Blow_sledgehammer"
+                        },
+                        {
+                            "id": "619cbfccbedcde2f5b3f7bdd",
+                            "name": "管道扳手",
+                            "normalizedName": "pipe-grip-wrench",
+                            "shortName": "管道扳手",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/619cbfccbedcde2f5b3f7bdd-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pipe_grip_wrench"
+                        },
+                        {
+                            "id": "62a0a098de7ac8199358053b",
+                            "name": "缝纫锥",
+                            "normalizedName": "awl",
+                            "shortName": "缝纫锥",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/62a0a098de7ac8199358053b-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Awl"
+                        },
+                        {
+                            "id": "619cbfeb6b8a1b37a54eebfa",
+                            "name": "Bulbex剪线器",
+                            "normalizedName": "bulbex-cable-cutter",
+                            "shortName": "Bulbex",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/619cbfeb6b8a1b37a54eebfa-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bulbex_cable_cutter"
+                        },
+                        {
+                            "id": "62a0a0bb621468534a797ad5",
+                            "name": "\"Master\"锉刀套装",
+                            "normalizedName": "set-of-files-master",
+                            "shortName": "Master",
+                            "width": 2,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/62a0a0bb621468534a797ad5-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Set_of_files_%22Master%22"
+                        },
+                        {
+                            "id": "5d1b317c86f7742523398392",
+                            "name": "手摇钻",
+                            "normalizedName": "hand-drill",
+                            "shortName": "手钻",
+                            "width": 3,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d1b317c86f7742523398392-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Hand_drill"
+                        },
+                        {
+                            "id": "5d40419286f774318526545f",
+                            "name": "金属切割剪刀",
+                            "normalizedName": "metal-cutting-scissors",
+                            "shortName": "切割剪刀",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d40419286f774318526545f-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Metal_cutting_scissors"
+                        },
+                        {
+                            "id": "5d40425986f7743185265461",
+                            "name": "剪线钳",
+                            "normalizedName": "nippers",
+                            "shortName": "剪线钳",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d40425986f7743185265461-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Nippers"
+                        },
+                        {
+                            "id": "5af04b6486f774195a3ebb49",
+                            "name": "Elite钳子",
+                            "normalizedName": "pliers-elite",
+                            "shortName": "钳子",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5af04b6486f774195a3ebb49-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pliers_Elite"
+                        },
+                        {
+                            "id": "5d1b31ce86f7742523398394",
+                            "name": "圆嘴钳",
+                            "normalizedName": "round-pliers",
+                            "shortName": "R形钳",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d1b31ce86f7742523398394-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Round_pliers"
+                        },
+                        {
+                            "id": "66b37f114410565a8f6789e2",
+                            "name": "Inseq燃气管扳手",
+                            "normalizedName": "inseq-gas-pipe-wrench",
+                            "shortName": "Inseq",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/66b37f114410565a8f6789e2-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Inseq_gas_pipe_wrench"
+                        },
+                        {
+                            "id": "5d63d33b86f7746ea9275524",
+                            "name": "平头螺丝刀",
+                            "normalizedName": "flat-screwdriver",
+                            "shortName": "平头",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d63d33b86f7746ea9275524-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Flat_screwdriver"
+                        },
+                        {
+                            "id": "5d4042a986f7743185265463",
+                            "name": "长平头螺丝刀",
+                            "normalizedName": "flat-screwdriver-long",
+                            "shortName": "长平头",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5d4042a986f7743185265463-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Flat_screwdriver_(Long)"
+                        },
+                        {
+                            "id": "61bf83814088ec1a363d7097",
+                            "name": "针线盒",
+                            "normalizedName": "sewing-kit",
+                            "shortName": "Krasavch.",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/61bf83814088ec1a363d7097-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Sewing_kit"
+                        },
+                        {
+                            "id": "590c2b4386f77425357b6123",
+                            "name": "钳子",
+                            "normalizedName": "pliers",
+                            "shortName": "钳子",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/590c2b4386f77425357b6123-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pliers"
+                        },
+                        {
+                            "id": "590c2c9c86f774245b1f03f2",
+                            "name": "施工用测量卷尺",
+                            "normalizedName": "construction-measuring-tape",
+                            "shortName": "测量卷尺",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/590c2c9c86f774245b1f03f2-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Construction_measuring_tape"
+                        },
+                        {
+                            "id": "590c2d8786f774245b1f03f3",
+                            "name": "螺丝刀",
+                            "normalizedName": "screwdriver",
+                            "shortName": "螺丝刀",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/590c2d8786f774245b1f03f3-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Screwdriver"
+                        },
+                        {
+                            "id": "590c2e1186f77425357b6124",
+                            "name": "一套工具",
+                            "normalizedName": "toolset",
+                            "shortName": "工具",
+                            "width": 2,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/590c2e1186f77425357b6124-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Toolset"
+                        },
+                        {
+                            "id": "590c311186f77424d1667482",
+                            "name": "扳手",
+                            "normalizedName": "wrench",
+                            "shortName": "扳手",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/590c311186f77424d1667482-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Wrench"
+                        },
+                        {
+                            "id": "60391afc25aff57af81f7085",
+                            "name": "棘轮扳手",
+                            "normalizedName": "ratchet-wrench",
+                            "shortName": "棘轮",
+                            "width": 1,
+                            "height": 2,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/60391afc25aff57af81f7085-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ratchet_wrench"
+                        },
+                        {
+                            "id": "5bc9c377d4351e3bac12251b",
+                            "name": "古董火镰",
+                            "normalizedName": "old-firesteel",
+                            "shortName": "火镰",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/5bc9c377d4351e3bac12251b-icon.webp",
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Old_firesteel"
+                        }
+                    ],
+                    "count": 10,
+                    "foundInRaid": true,
+                    "dogTagLevel": 0,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "zones": [],
                     "requiredKeys": null
                 }
             ],
