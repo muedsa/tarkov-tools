@@ -14568,26 +14568,6 @@
                         "count": 1,
                         "quantity": 1,
                         "attributes": []
-                    },
-                    {
-                        "item": {
-                            "id": "66507eabf5ddb0818b085b68",
-                            "name": "2A2-(b-TG) 兴奋剂注射器",
-                            "normalizedName": "2a2-b-tg-stimulant-injector",
-                            "shortName": "2A2-(b-TG)",
-                            "width": 1,
-                            "height": 1,
-                            "types": [
-                                "injectors",
-                                "meds",
-                                "provisions"
-                            ],
-                            "iconLink": "https://assets.tarkov.dev/66507eabf5ddb0818b085b68-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/2A2-(b-TG)_stimulant_injector"
-                        },
-                        "count": 6,
-                        "quantity": 6,
-                        "attributes": []
                     }
                 ],
                 "offerUnlock": [],
@@ -19544,8 +19524,8 @@
                             "iconLink": "https://assets.tarkov.dev/5d235b4d86f7742e017bc88a-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/GP_coin"
                         },
-                        "count": 102,
-                        "quantity": 102,
+                        "count": 250,
+                        "quantity": 250,
                         "attributes": []
                     },
                     {
@@ -74709,23 +74689,6 @@
                 },
                 {
                     "task": {
-                        "id": "596760e186f7741e11214d58",
-                        "name": "邮递员派特 - 2",
-                        "normalizedName": "postman-pat-part-2",
-                        "taskImageLink": "https://assets.tarkov.dev/596760e186f7741e11214d58.webp",
-                        "trader": {
-                            "id": "54cb57776803fa99248b456e",
-                            "name": "Therapist",
-                            "normalizedName": "therapist",
-                            "imageLink": "https://assets.tarkov.dev/54cb57776803fa99248b456e.webp"
-                        }
-                    },
-                    "status": [
-                        "complete"
-                    ]
-                },
-                {
-                    "task": {
                         "id": "597a0e5786f77426d66c0636",
                         "name": "化学品 - 3",
                         "normalizedName": "chemical-part-3",
@@ -79983,8 +79946,8 @@
                             "iconLink": "https://assets.tarkov.dev/67dc255ee3028a8b120efc48-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/.50_BMG_M33"
                         },
-                        "count": 18,
-                        "quantity": 18,
+                        "count": 50,
+                        "quantity": 50,
                         "attributes": []
                     }
                 ],
@@ -84226,7 +84189,7 @@
                 "customization": []
             },
             "factionName": "Any",
-            "kappaRequired": true,
+            "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/59675ea386f77414b32bded2.webp"
         },
@@ -84368,7 +84331,7 @@
                 "customization": []
             },
             "factionName": "Any",
-            "kappaRequired": true,
+            "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/596760e186f7741e11214d58.webp"
         },
@@ -340333,8 +340296,8 @@
                             "iconLink": "https://assets.tarkov.dev/6529302b8c26af6326029fb7-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/6.8x51mm_SIG_FMJ"
                         },
-                        "count": 51,
-                        "quantity": 51,
+                        "count": 80,
+                        "quantity": 80,
                         "attributes": []
                     },
                     {
