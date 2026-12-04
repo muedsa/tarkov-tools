@@ -27101,7 +27101,20 @@
                     "level": 1,
                     "taskUnlock": null,
                     "duration": 12600,
-                    "requiredQuestItems": [],
+                    "requiredQuestItems": [
+                        {
+                            "id": "68c721ef980898142c0b3c5a",
+                            "name": "14-4 KORD 站点 K.Arshavin 钥匙卡 (受损)",
+                            "normalizedName": "68c721ef980898142c0b3c5a",
+                            "shortName": "14-4损坏",
+                            "description": "签发给 K. Arshavin 的 14-4 KORD 站点钥匙卡。这玩意经历了长期风吹日晒，可能已经消磁了。",
+                            "width": 1,
+                            "height": 1,
+                            "types": [],
+                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "wikiLink": null
+                        }
+                    ],
                     "requiredItems": [
                         {
                             "item": {
@@ -28975,7 +28988,20 @@
                     "level": 1,
                     "taskUnlock": null,
                     "duration": 19800,
-                    "requiredQuestItems": [],
+                    "requiredQuestItems": [
+                        {
+                            "id": "68e7d35483bb1cc4ac02d8c7",
+                            "name": "在勒热夫斯基车内找到的硬盘",
+                            "normalizedName": "68e7d35483bb1cc4ac02d8c7",
+                            "shortName": "A.P. HDD",
+                            "description": "从 A.P. 待过的车上找到的硬盘，说不定里面还留着什么重要数据。",
+                            "width": 1,
+                            "height": 1,
+                            "types": [],
+                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "wikiLink": null
+                        }
+                    ],
                     "requiredItems": [
                         {
                             "item": {
