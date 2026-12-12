@@ -81078,7 +81078,7 @@
             "id": "67af4c1405c58dc6f7056667",
             "tarkovDataId": "67af4c1405c58dc6f7056667",
             "name": "有利可图的生意",
-            "normalizedName": "profitable-venture",
+            "normalizedName": "profitable-venture-usec",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -81205,7 +81205,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c1405c58dc6f7056667.webp"
@@ -81214,7 +81214,7 @@
             "id": "67af4c169d95ad16e004fd86",
             "tarkovDataId": "67af4c169d95ad16e004fd86",
             "name": "安全保障",
-            "normalizedName": "safety-guarantee",
+            "normalizedName": "safety-guarantee-bear",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -81403,7 +81403,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c169d95ad16e004fd86.webp"
@@ -81550,7 +81550,7 @@
             "id": "67af4c17f4f1fb58a907f8f6",
             "tarkovDataId": "67af4c17f4f1fb58a907f8f6",
             "name": "学无止境",
-            "normalizedName": "never-too-late-to-learn",
+            "normalizedName": "never-too-late-to-learn-usec",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -81566,7 +81566,7 @@
                     "task": {
                         "id": "67af4c1405c58dc6f7056667",
                         "name": "有利可图的生意",
-                        "normalizedName": "profitable-venture",
+                        "normalizedName": "profitable-venture-usec",
                         "taskImageLink": "https://assets.tarkov.dev/67af4c1405c58dc6f7056667.webp",
                         "trader": {
                             "id": "58330581ace78e27b8b10cee",
@@ -81744,7 +81744,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c17f4f1fb58a907f8f6.webp"
@@ -81753,7 +81753,7 @@
             "id": "67af4c1991ee75c6d7060a16",
             "tarkovDataId": "67af4c1991ee75c6d7060a16",
             "name": "站稳脚跟",
-            "normalizedName": "get-a-foothold",
+            "normalizedName": "get-a-foothold-usec",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -81769,7 +81769,7 @@
                     "task": {
                         "id": "67af4c17f4f1fb58a907f8f6",
                         "name": "学无止境",
-                        "normalizedName": "never-too-late-to-learn",
+                        "normalizedName": "never-too-late-to-learn-usec",
                         "taskImageLink": "https://assets.tarkov.dev/67af4c17f4f1fb58a907f8f6.webp",
                         "trader": {
                             "id": "58330581ace78e27b8b10cee",
@@ -82115,7 +82115,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c1991ee75c6d7060a16.webp"
@@ -82124,7 +82124,7 @@
             "id": "67af4c1a6c3ebfd8e6034916",
             "tarkovDataId": "67af4c1a6c3ebfd8e6034916",
             "name": "利润保留",
-            "normalizedName": "profit-retention",
+            "normalizedName": "profit-retention-bear",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -82140,7 +82140,7 @@
                     "task": {
                         "id": "67af4c1cc0e59d55e2010b97",
                         "name": "人生之课",
-                        "normalizedName": "a-life-lesson",
+                        "normalizedName": "a-life-lesson-bear",
                         "taskImageLink": "https://assets.tarkov.dev/67af4c1cc0e59d55e2010b97.webp",
                         "trader": {
                             "id": "58330581ace78e27b8b10cee",
@@ -82291,7 +82291,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c1a6c3ebfd8e6034916.webp"
@@ -82300,7 +82300,7 @@
             "id": "67af4c1cc0e59d55e2010b97",
             "tarkovDataId": "67af4c1cc0e59d55e2010b97",
             "name": "人生之课",
-            "normalizedName": "a-life-lesson",
+            "normalizedName": "a-life-lesson-bear",
             "trader": {
                 "id": "58330581ace78e27b8b10cee",
                 "name": "Skier",
@@ -82316,7 +82316,7 @@
                     "task": {
                         "id": "67af4c169d95ad16e004fd86",
                         "name": "安全保障",
-                        "normalizedName": "safety-guarantee",
+                        "normalizedName": "safety-guarantee-bear",
                         "taskImageLink": "https://assets.tarkov.dev/67af4c169d95ad16e004fd86.webp",
                         "trader": {
                             "id": "58330581ace78e27b8b10cee",
@@ -82492,7 +82492,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/67af4c1cc0e59d55e2010b97.webp"
@@ -89807,7 +89807,7 @@
             "id": "59ca1a6286f774509a270942",
             "tarkovDataId": "59ca1a6286f774509a270942",
             "name": "铁证如山",
-            "normalizedName": "ironclad-proof",
+            "normalizedName": "ironclad-proof-usec",
             "trader": {
                 "id": "54cb50c76803fa8b248b4571",
                 "name": "Prapor",
@@ -90186,7 +90186,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/59ca1a6286f774509a270942.webp"
@@ -91268,7 +91268,7 @@
             "id": "5a27b7a786f774579c3eb376",
             "tarkovDataId": "5a27b7a786f774579c3eb376",
             "name": "猎虎行动",
-            "normalizedName": "tigr-safari",
+            "normalizedName": "tigr-safari-usec",
             "trader": {
                 "id": "5935c25fb3acc3127c3d8cd9",
                 "name": "Peacekeeper",
@@ -91484,7 +91484,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/5a27b7a786f774579c3eb376.webp"
@@ -91493,7 +91493,7 @@
             "id": "5a27b7d686f77460d847e6a6",
             "tarkovDataId": "5a27b7d686f77460d847e6a6",
             "name": "破铜烂铁",
-            "normalizedName": "scrap-metal",
+            "normalizedName": "scrap-metal-bear",
             "trader": {
                 "id": "5935c25fb3acc3127c3d8cd9",
                 "name": "Peacekeeper",
@@ -91876,7 +91876,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/5a27b7d686f77460d847e6a6.webp"
@@ -105297,7 +105297,7 @@
             "id": "5c0bd01e86f7747cdd799e56",
             "tarkovDataId": "5c0bd01e86f7747cdd799e56",
             "name": "彻夜难眠",
-            "normalizedName": "insomnia",
+            "normalizedName": "insomnia-bear",
             "trader": {
                 "id": "5935c25fb3acc3127c3d8cd9",
                 "name": "Peacekeeper",
@@ -105561,7 +105561,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/5c0bd01e86f7747cdd799e56.webp"
@@ -107250,7 +107250,7 @@
                             "types": [
                                 "gun"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "iconLink": "https://assets.tarkov.dev/6a15ae2ae5267ba21c07f98f-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/HK_416A5_5.56x45_assault_rifle"
                         },
                         {
@@ -107523,7 +107523,7 @@
                             "types": [
                                 "gun"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "iconLink": "https://assets.tarkov.dev/6a15ae2ae5267ba21c07f98f-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/HK_416A5_5.56x45_assault_rifle"
                         },
                         {
@@ -107796,7 +107796,7 @@
                             "types": [
                                 "gun"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "iconLink": "https://assets.tarkov.dev/6a15ae2ae5267ba21c07f98f-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/HK_416A5_5.56x45_assault_rifle"
                         },
                         {
@@ -108074,7 +108074,7 @@
                             "types": [
                                 "gun"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "iconLink": "https://assets.tarkov.dev/6a15ae2ae5267ba21c07f98f-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/HK_416A5_5.56x45_assault_rifle"
                         },
                         {
@@ -140317,7 +140317,7 @@
                             "types": [
                                 "gun"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/unknown-item-icon.jpg",
+                            "iconLink": "https://assets.tarkov.dev/6a15ae2ae5267ba21c07f98f-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/HK_416A5_5.56x45_assault_rifle"
                         }
                     ],
