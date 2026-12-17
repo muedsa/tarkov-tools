@@ -17,6 +17,8 @@ on:
         required: false
       DEPLOY_KNOWN_HOSTS:
         required: true
+  schedule:
+    - cron: "23 20 * * *"
 
 jobs:
   sync:
