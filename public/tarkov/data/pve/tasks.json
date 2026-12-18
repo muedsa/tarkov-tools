@@ -28043,7 +28043,7 @@
                     "task": {
                         "id": "6391359b9444fb141f4e6ee6",
                         "name": "一信之缘",
-                        "normalizedName": "youve-got-mail",
+                        "normalizedName": "youve-got-mail-usec",
                         "taskImageLink": "https://assets.tarkov.dev/6391359b9444fb141f4e6ee6.webp",
                         "trader": {
                             "id": "54cb50c76803fa8b248b4571",
@@ -129028,7 +129028,7 @@
             "id": "6391359b9444fb141f4e6ee6",
             "tarkovDataId": "6391359b9444fb141f4e6ee6",
             "name": "一信之缘",
-            "normalizedName": "youve-got-mail",
+            "normalizedName": "youve-got-mail-usec",
             "trader": {
                 "id": "54cb50c76803fa8b248b4571",
                 "name": "Prapor",
@@ -129190,7 +129190,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "USEC",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/6391359b9444fb141f4e6ee6.webp"
@@ -146389,7 +146389,7 @@
             "id": "66aa58245ab22944110db6e9",
             "tarkovDataId": "66aa58245ab22944110db6e9",
             "name": "新路线，新机遇",
-            "normalizedName": "new-paths",
+            "normalizedName": "new-paths-bear",
             "trader": {
                 "id": "5935c25fb3acc3127c3d8cd9",
                 "name": "Peacekeeper",
@@ -146669,7 +146669,7 @@
                 "achievement": [],
                 "customization": []
             },
-            "factionName": "Any",
+            "factionName": "BEAR",
             "kappaRequired": false,
             "lightkeeperRequired": false,
             "taskImageLink": "https://assets.tarkov.dev/66aa58245ab22944110db6e9.webp"
