@@ -1593,7 +1593,7 @@
                     {
                         "id": "68f11224197b61ffe703b16f",
                         "name": "硬汉 PMC 玩偶",
-                        "normalizedName": "hardened-pmc-figurine",
+                        "normalizedName": "pmc-hardened-figurine",
                         "types": [
                             "barter",
                             "noFlea"
@@ -1925,7 +1925,7 @@
                     {
                         "id": "68f11224197b61ffe703b16f",
                         "name": "硬汉 PMC 玩偶",
-                        "normalizedName": "hardened-pmc-figurine",
+                        "normalizedName": "pmc-hardened-figurine",
                         "types": [
                             "barter",
                             "noFlea"
@@ -2359,7 +2359,7 @@
                     {
                         "id": "68f11224197b61ffe703b16f",
                         "name": "硬汉 PMC 玩偶",
-                        "normalizedName": "hardened-pmc-figurine",
+                        "normalizedName": "pmc-hardened-figurine",
                         "types": [
                             "barter",
                             "noFlea"
@@ -5368,7 +5368,7 @@
                     {
                         "id": "5aa7d03ae5b5b00016327db5",
                         "name": "UNTAR头盔",
-                        "normalizedName": "untar-helmet",
+                        "normalizedName": "usgi-pasgt-helmet-untar",
                         "types": [
                             "helmet",
                             "wearable"
@@ -5378,8 +5378,8 @@
                     },
                     {
                         "id": "5a154d5cfcdbcb001a3b00da",
-                        "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                        "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
+                        "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                        "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                         "types": [
                             "helmet",
                             "noFlea",
@@ -5411,8 +5411,8 @@
                     },
                     {
                         "id": "5ac8d6885acfc400180ae7b0",
-                        "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                        "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
+                        "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                        "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                         "types": [
                             "helmet",
                             "noFlea",
@@ -5745,7 +5745,7 @@
                     {
                         "id": "5ea05cf85ad9772e6624305d",
                         "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                        "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                        "normalizedName": "tac-kek-fast-helmet-replica",
                         "types": [
                             "helmet",
                             "wearable"
@@ -6035,7 +6035,7 @@
                     {
                         "id": "6a8462325494d3719f000824",
                         "name": "Devtac 浪人防弹头盔（橄榄色）",
-                        "normalizedName": "devtac-ronin-ballistic-helmet-olive",
+                        "normalizedName": "devtac-ronin-ballistic-helmet-green-plastic",
                         "types": [
                             "noFlea",
                             "wearable"
@@ -6218,7 +6218,7 @@
                     {
                         "id": "5a16b9fffcdbcb0176308b34",
                         "name": "Ops-Core FAST RAC 耳机",
-                        "normalizedName": "ops-core-fast-rac-headset",
+                        "normalizedName": "ops-core-fast-rac-headset-tan",
                         "types": [
                             "headphones",
                             "wearable"
@@ -7671,8 +7671,8 @@
                     },
                     {
                         "id": "5a154d5cfcdbcb001a3b00da",
-                        "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                        "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
+                        "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                        "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                         "types": [
                             "helmet",
                             "noFlea",

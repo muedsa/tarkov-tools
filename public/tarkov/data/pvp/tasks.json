@@ -12436,6 +12436,11 @@
                     "description": "在疼痛状态下消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -12449,6 +12454,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -12479,16 +12489,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -15511,6 +15511,11 @@
                     "description": "在任意地图使用 Steyr AUG 消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -15524,6 +15529,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -15554,16 +15564,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -41788,6 +41788,11 @@
                     "description": "消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -41801,6 +41806,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -41831,16 +41841,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -41930,7 +41930,7 @@
                         {
                             "id": "68f11224197b61ffe703b16f",
                             "name": "硬汉 PMC 玩偶",
-                            "normalizedName": "hardened-pmc-figurine",
+                            "normalizedName": "pmc-hardened-figurine",
                             "shortName": "硬汉",
                             "width": 1,
                             "height": 2,
@@ -47777,7 +47777,7 @@
                         {
                             "id": "68f11224197b61ffe703b16f",
                             "name": "硬汉 PMC 玩偶",
-                            "normalizedName": "hardened-pmc-figurine",
+                            "normalizedName": "pmc-hardened-figurine",
                             "shortName": "硬汉",
                             "width": 1,
                             "height": 2,
@@ -48901,6 +48901,11 @@
                     "description": "在同场战局中找到并消灭 Knight",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5704e4dad2720bb55b8b4567",
                             "name": "灯塔",
                             "normalizedName": "lighthouse"
@@ -48919,11 +48924,6 @@
                             "id": "56f40101d2720b2a4d8b45d6",
                             "name": "海关",
                             "normalizedName": "customs"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -53910,7 +53910,7 @@
                         {
                             "id": "68f11224197b61ffe703b16f",
                             "name": "硬汉 PMC 玩偶",
-                            "normalizedName": "hardened-pmc-figurine",
+                            "normalizedName": "pmc-hardened-figurine",
                             "shortName": "硬汉",
                             "width": 1,
                             "height": 2,
@@ -57138,6 +57138,11 @@
                     "description": "使用轻机枪消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -57151,6 +57156,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -57181,16 +57191,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -58679,7 +58679,7 @@
                         {
                             "id": "6ab60a62d60e0dec3e04ff2c",
                             "name": "USEC 狗牌",
-                            "normalizedName": "dogtag-usec-21",
+                            "normalizedName": "dogtag-usec-22",
                             "shortName": "USEC",
                             "width": 1,
                             "height": 1,
@@ -58693,7 +58693,7 @@
                         {
                             "id": "6ab60a57615ae75bdd0e39ce",
                             "name": "USEC 狗牌",
-                            "normalizedName": "dogtag-usec-20",
+                            "normalizedName": "dogtag-usec-21",
                             "shortName": "USEC",
                             "width": 1,
                             "height": 1,
@@ -58703,6 +58703,20 @@
                             ],
                             "iconLink": "https://assets.tarkov.dev/6ab60a57615ae75bdd0e39ce-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag"
+                        },
+                        {
+                            "id": "6ab60a4d5c0779ba1e0aabad",
+                            "name": "Dogtag USEC",
+                            "normalizedName": "dogtag-usec-20",
+                            "shortName": "USEC",
+                            "width": 1,
+                            "height": 1,
+                            "types": [
+                                "barter",
+                                "noFlea"
+                            ],
+                            "iconLink": "https://assets.tarkov.dev/6ab60a4d5c0779ba1e0aabad-icon.webp",
+                            "wikiLink": null
                         },
                         {
                             "id": "6ab60a252bc101093f05029f",
@@ -60950,9 +60964,9 @@
                     {
                         "item": {
                             "id": "707265736574000000000080",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐） 护颚",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan-gunsight",
-                            "shortName": "FAST MT 护颚",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan) 护颚",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan-gunsight",
+                            "shortName": "FAST XP 护颚",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -60970,7 +60984,7 @@
                         "item": {
                             "id": "70726573657400000000001d",
                             "name": "Ops-Core FAST MT 超级高切头盔（黑色） RAC",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black-rac",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black-rac",
                             "shortName": "FAST MT RAC",
                             "width": 2,
                             "height": 2,
@@ -60978,7 +60992,7 @@
                                 "noFlea",
                                 "preset"
                             ],
-                            "iconLink": "https://assets.tarkov.dev/opscorefastmtfsrac000001-icon.webp",
+                            "iconLink": "https://assets.tarkov.dev/70726573657400000000001d-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ops-Core_FAST_MT_Super_High_Cut_helmet_(Black)"
                         },
                         "count": 1,
@@ -60998,9 +61012,9 @@
                         "level": 4,
                         "item": {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -61024,7 +61038,7 @@
                         "item": {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
                             "name": "Ops-Core FAST头盔多重打击防弹面罩",
-                            "normalizedName": "ops-core-fast-multi-hit-ballistic-face-shield",
+                            "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
                             "height": 2,
@@ -65031,7 +65045,7 @@
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
                             "name": "Surefire SOCOM556-RC2 5.56x45消音器",
-                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor",
+                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
                             "height": 1,
@@ -65393,7 +65407,7 @@
                             {
                                 "id": "5a16b9fffcdbcb0176308b34",
                                 "name": "Ops-Core FAST RAC 耳机",
-                                "normalizedName": "ops-core-fast-rac-headset",
+                                "normalizedName": "ops-core-fast-rac-headset-tan",
                                 "shortName": "RAC",
                                 "width": 2,
                                 "height": 1,
@@ -66716,7 +66730,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -66970,9 +66984,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -67029,7 +67043,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -67084,9 +67098,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -68551,7 +68565,7 @@
                         {
                             "id": "68f11224197b61ffe703b16f",
                             "name": "硬汉 PMC 玩偶",
-                            "normalizedName": "hardened-pmc-figurine",
+                            "normalizedName": "pmc-hardened-figurine",
                             "shortName": "硬汉",
                             "width": 1,
                             "height": 2,
@@ -104891,6 +104905,11 @@
                             "normalizedName": "streets-of-tarkov"
                         },
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -104904,6 +104923,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -104929,16 +104953,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -107261,8 +107275,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6a3bffbebc377285900b85cf-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Howa_Type_20_5.56x45_assault_rifle"
@@ -107301,7 +107314,7 @@
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
                                 "name": "UNTAR头盔",
-                                "normalizedName": "untar-helmet",
+                                "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
                                 "height": 2,
@@ -107534,8 +107547,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6a3bffbebc377285900b85cf-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Howa_Type_20_5.56x45_assault_rifle"
@@ -107574,7 +107586,7 @@
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
                                 "name": "UNTAR头盔",
-                                "normalizedName": "untar-helmet",
+                                "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
                                 "height": 2,
@@ -107807,8 +107819,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6a3bffbebc377285900b85cf-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Howa_Type_20_5.56x45_assault_rifle"
@@ -107847,7 +107858,7 @@
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
                                 "name": "UNTAR头盔",
-                                "normalizedName": "untar-helmet",
+                                "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
                                 "height": 2,
@@ -108085,8 +108096,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6a3bffbebc377285900b85cf-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Howa_Type_20_5.56x45_assault_rifle"
@@ -108125,7 +108135,7 @@
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
                                 "name": "UNTAR头盔",
-                                "normalizedName": "untar-helmet",
+                                "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
                                 "height": 2,
@@ -108170,7 +108180,7 @@
                         "item": {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -110672,7 +110682,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -110685,9 +110695,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -110727,9 +110737,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -111151,7 +111161,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -111522,7 +111532,7 @@
                         {
                             "id": "6a8462325494d3719f000824",
                             "name": "Devtac 浪人防弹头盔（橄榄色）",
-                            "normalizedName": "devtac-ronin-ballistic-helmet-olive",
+                            "normalizedName": "devtac-ronin-ballistic-helmet-green-plastic",
                             "shortName": "浪人",
                             "width": 2,
                             "height": 2,
@@ -111763,7 +111773,7 @@
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
                             "name": "Ops-Core FAST RAC 耳机",
-                            "normalizedName": "ops-core-fast-rac-headset",
+                            "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
                             "height": 1,
@@ -116539,9 +116549,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -116754,9 +116764,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -122920,6 +122930,11 @@
                     "description": "命中头部击杀Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -122933,6 +122948,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -122963,16 +122983,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -125486,9 +125496,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -125501,9 +125511,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -125545,7 +125555,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -125715,7 +125725,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -140287,8 +140297,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6a3bffbebc377285900b85cf-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Howa_Type_20_5.56x45_assault_rifle"
@@ -140301,8 +140310,7 @@
                             "width": 1,
                             "height": 1,
                             "types": [
-                                "gun",
-                                "noFlea"
+                                "gun"
                             ],
                             "iconLink": "https://assets.tarkov.dev/69f9ebbcaae020b0db02f65d-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Norinco_QBZ-191_5.8x42_assault_rifle"
@@ -145169,6 +145177,11 @@
                     "description": "6667196a74bbc3a671ef49f8",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -145182,6 +145195,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -145212,16 +145230,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -146289,6 +146297,11 @@
                             "normalizedName": "interchange"
                         },
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5704e4dad2720bb55b8b4567",
                             "name": "灯塔",
                             "normalizedName": "lighthouse"
@@ -146302,11 +146315,6 @@
                             "id": "5704e3c2d2720bac5b8b4567",
                             "name": "森林",
                             "normalizedName": "woods"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         },
                         {
                             "id": "55f2d3fd4bdc2d5f408b4567",
@@ -153662,7 +153670,8 @@
                             "width": 2,
                             "height": 2,
                             "types": [
-                                "noFlea"
+                                "noFlea",
+                                "specialSlot"
                             ],
                             "iconLink": "https://assets.tarkov.dev/63a0b2eabea67a6d93009e52-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Radio_repeater"
@@ -161898,7 +161907,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -164077,7 +164087,7 @@
                         {
                             "id": "5a16ba61fcdbcb098008728a",
                             "name": "Ops-Core FAST GUNSIGHT护颚",
-                            "normalizedName": "ops-core-fast-gunsight-mandible",
+                            "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
                             "height": 2,
@@ -164117,7 +164127,7 @@
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
                             "name": "Ops-Core FAST头盔多重打击防弹面罩",
-                            "normalizedName": "ops-core-fast-multi-hit-ballistic-face-shield",
+                            "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
                             "height": 2,
@@ -164491,7 +164501,7 @@
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
                             "name": "Ops-Core FAST RAC 耳机",
-                            "normalizedName": "ops-core-fast-rac-headset",
+                            "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
                             "height": 1,
@@ -170962,9 +170972,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -170977,9 +170987,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -171021,7 +171031,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -171620,7 +171630,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -173007,7 +173017,7 @@
                         {
                             "id": "661e52e29c8b4dadef008577",
                             "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-black",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -173020,7 +173030,7 @@
                         {
                             "id": "661e53149c8b4dadef008579",
                             "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-fde",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -173033,7 +173043,7 @@
                         {
                             "id": "558032614bdc2de7118b4585",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -173046,7 +173056,7 @@
                         {
                             "id": "58c157be86f77403c74b2bb6",
                             "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -173059,7 +173069,7 @@
                         {
                             "id": "58c157c886f774032749fb06",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-stealth-grey",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -173072,7 +173082,7 @@
                         {
                             "id": "661e52415be02310ed07a07a",
                             "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -173085,7 +173095,7 @@
                         {
                             "id": "661e52b5b099f32c28003586",
                             "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -194058,7 +194068,7 @@
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
                             "name": "Surefire SOCOM556-RC2 5.56x45消音器",
-                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor",
+                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
                             "height": 1,
@@ -198237,7 +198247,8 @@
                             "width": 2,
                             "height": 2,
                             "types": [
-                                "noFlea"
+                                "noFlea",
+                                "specialSlot"
                             ],
                             "iconLink": "https://assets.tarkov.dev/63a0b2eabea67a6d93009e52-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Radio_repeater"
@@ -206473,7 +206484,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -208652,7 +208664,7 @@
                         {
                             "id": "5a16ba61fcdbcb098008728a",
                             "name": "Ops-Core FAST GUNSIGHT护颚",
-                            "normalizedName": "ops-core-fast-gunsight-mandible",
+                            "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
                             "height": 2,
@@ -208692,7 +208704,7 @@
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
                             "name": "Ops-Core FAST头盔多重打击防弹面罩",
-                            "normalizedName": "ops-core-fast-multi-hit-ballistic-face-shield",
+                            "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
                             "height": 2,
@@ -209066,7 +209078,7 @@
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
                             "name": "Ops-Core FAST RAC 耳机",
-                            "normalizedName": "ops-core-fast-rac-headset",
+                            "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
                             "height": 1,
@@ -215537,9 +215549,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -215552,9 +215564,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -215596,7 +215608,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -216195,7 +216207,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -217582,7 +217594,7 @@
                         {
                             "id": "661e52e29c8b4dadef008577",
                             "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-black",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -217595,7 +217607,7 @@
                         {
                             "id": "661e53149c8b4dadef008579",
                             "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-fde",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -217608,7 +217620,7 @@
                         {
                             "id": "558032614bdc2de7118b4585",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -217621,7 +217633,7 @@
                         {
                             "id": "58c157be86f77403c74b2bb6",
                             "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -217634,7 +217646,7 @@
                         {
                             "id": "58c157c886f774032749fb06",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-stealth-grey",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -217647,7 +217659,7 @@
                         {
                             "id": "661e52415be02310ed07a07a",
                             "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -217660,7 +217672,7 @@
                         {
                             "id": "661e52b5b099f32c28003586",
                             "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -238633,7 +238645,7 @@
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
                             "name": "Surefire SOCOM556-RC2 5.56x45消音器",
-                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor",
+                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
                             "height": 1,
@@ -242212,7 +242224,8 @@
                             "width": 2,
                             "height": 2,
                             "types": [
-                                "noFlea"
+                                "noFlea",
+                                "specialSlot"
                             ],
                             "iconLink": "https://assets.tarkov.dev/63a0b2eabea67a6d93009e52-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Radio_repeater"
@@ -252941,7 +252954,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -255120,7 +255134,7 @@
                         {
                             "id": "5a16ba61fcdbcb098008728a",
                             "name": "Ops-Core FAST GUNSIGHT护颚",
-                            "normalizedName": "ops-core-fast-gunsight-mandible",
+                            "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
                             "height": 2,
@@ -255160,7 +255174,7 @@
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
                             "name": "Ops-Core FAST头盔多重打击防弹面罩",
-                            "normalizedName": "ops-core-fast-multi-hit-ballistic-face-shield",
+                            "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
                             "height": 2,
@@ -255534,7 +255548,7 @@
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
                             "name": "Ops-Core FAST RAC 耳机",
-                            "normalizedName": "ops-core-fast-rac-headset",
+                            "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
                             "height": 1,
@@ -262005,9 +262019,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -262020,9 +262034,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -262064,7 +262078,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -262663,7 +262677,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -264050,7 +264064,7 @@
                         {
                             "id": "661e52e29c8b4dadef008577",
                             "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-black",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -264063,7 +264077,7 @@
                         {
                             "id": "661e53149c8b4dadef008579",
                             "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-fde",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -264076,7 +264090,7 @@
                         {
                             "id": "558032614bdc2de7118b4585",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -264089,7 +264103,7 @@
                         {
                             "id": "58c157be86f77403c74b2bb6",
                             "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -264102,7 +264116,7 @@
                         {
                             "id": "58c157c886f774032749fb06",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-stealth-grey",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -264115,7 +264129,7 @@
                         {
                             "id": "661e52415be02310ed07a07a",
                             "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -264128,7 +264142,7 @@
                         {
                             "id": "661e52b5b099f32c28003586",
                             "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -285101,7 +285115,7 @@
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
                             "name": "Surefire SOCOM556-RC2 5.56x45消音器",
-                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor",
+                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
                             "height": 1,
@@ -292076,6 +292090,11 @@
                     "description": "在完成其他目标的同时消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -292089,6 +292108,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -292119,16 +292143,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -292779,6 +292793,11 @@
                     "description": "在完成其他目标的同时消灭 Scav",
                     "maps": [
                         {
+                            "id": "69af492a4819ea4ba10a69c5",
+                            "name": "破冰船",
+                            "normalizedName": "icebreaker"
+                        },
+                        {
                             "id": "5714dbc024597771384a510d",
                             "name": "立交桥",
                             "normalizedName": "interchange"
@@ -292792,6 +292811,11 @@
                             "id": "5704e5fad2720bc05b8b4567",
                             "name": "储备站",
                             "normalizedName": "reserve"
+                        },
+                        {
+                            "id": "68236e8153654e8c1200798a",
+                            "name": "Ground Zero 教程",
+                            "normalizedName": "ground-zero-tutorial"
                         },
                         {
                             "id": "5704e554d2720bac5b8b456e",
@@ -292822,16 +292846,6 @@
                             "id": "59fc81d786f774390775787e",
                             "name": "夜间工厂",
                             "normalizedName": "night-factory"
-                        },
-                        {
-                            "id": "68236e8153654e8c1200798a",
-                            "name": "Ground Zero 教程",
-                            "normalizedName": "ground-zero-tutorial"
-                        },
-                        {
-                            "id": "69af492a4819ea4ba10a69c5",
-                            "name": "破冰船",
-                            "normalizedName": "icebreaker"
                         }
                     ],
                     "optional": false,
@@ -294499,7 +294513,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -294959,7 +294974,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -295471,7 +295487,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -296624,7 +296641,8 @@
                             "width": 2,
                             "height": 2,
                             "types": [
-                                "noFlea"
+                                "noFlea",
+                                "specialSlot"
                             ],
                             "iconLink": "https://assets.tarkov.dev/63a0b2eabea67a6d93009e52-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Radio_repeater"
@@ -304860,7 +304878,8 @@
                             "width": 2,
                             "height": 1,
                             "types": [
-                                "ammoBox"
+                                "ammoBox",
+                                "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/57372d1b2459776862260581-icon.webp",
                             "wikiLink": "https://escapefromtarkov.fandom.com/wiki/5.45x39mm_PP_gs_ammo_pack_(120_pcs)"
@@ -307039,7 +307058,7 @@
                         {
                             "id": "5a16ba61fcdbcb098008728a",
                             "name": "Ops-Core FAST GUNSIGHT护颚",
-                            "normalizedName": "ops-core-fast-gunsight-mandible",
+                            "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
                             "height": 2,
@@ -307079,7 +307098,7 @@
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
                             "name": "Ops-Core FAST头盔多重打击防弹面罩",
-                            "normalizedName": "ops-core-fast-multi-hit-ballistic-face-shield",
+                            "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
                             "height": 2,
@@ -307453,7 +307472,7 @@
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
                             "name": "Ops-Core FAST RAC 耳机",
-                            "normalizedName": "ops-core-fast-rac-headset",
+                            "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
                             "height": 1,
@@ -313924,9 +313943,9 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-black",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -313939,9 +313958,9 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST MT 超级高切 头盔（城市褐）",
-                            "normalizedName": "ops-core-fast-mt-super-high-cut-helmet-urban-tan",
-                            "shortName": "FAST MT",
+                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
+                            "shortName": "FAST XP",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -313983,7 +314002,7 @@
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
                             "name": "UNTAR头盔",
-                            "normalizedName": "untar-helmet",
+                            "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
                             "height": 2,
@@ -314582,7 +314601,7 @@
                         {
                             "id": "5ea05cf85ad9772e6624305d",
                             "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
-                            "normalizedName": "tac-kek-fast-mt-helmet-replica",
+                            "normalizedName": "tac-kek-fast-helmet-replica",
                             "shortName": "TK Fast MT",
                             "width": 2,
                             "height": 2,
@@ -315969,7 +315988,7 @@
                         {
                             "id": "661e52e29c8b4dadef008577",
                             "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-black",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -315982,7 +316001,7 @@
                         {
                             "id": "661e53149c8b4dadef008579",
                             "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
-                            "normalizedName": "tangodown-bgv-qditi-foregrip-fde",
+                            "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
                             "height": 1,
@@ -315995,7 +316014,7 @@
                         {
                             "id": "558032614bdc2de7118b4585",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -316008,7 +316027,7 @@
                         {
                             "id": "58c157be86f77403c74b2bb6",
                             "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -316021,7 +316040,7 @@
                         {
                             "id": "58c157c886f774032749fb06",
                             "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
-                            "normalizedName": "tangodown-stubby-bgv-mk46k-foregrip-stealth-grey",
+                            "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
                             "height": 1,
@@ -316034,7 +316053,7 @@
                         {
                             "id": "661e52415be02310ed07a07a",
                             "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-black",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -316047,7 +316066,7 @@
                         {
                             "id": "661e52b5b099f32c28003586",
                             "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
-                            "normalizedName": "tangodown-stubby-bgv-qdk-foregrip-fde",
+                            "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
                             "height": 1,
@@ -337020,7 +337039,7 @@
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
                             "name": "Surefire SOCOM556-RC2 5.56x45消音器",
-                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor",
+                            "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
                             "height": 1,
