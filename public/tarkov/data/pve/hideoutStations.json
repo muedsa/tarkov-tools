@@ -29761,6 +29761,2819 @@
             ]
         },
         {
+            "id": "5df8a81f8f77747fcf5f5702",
+            "name": "圣诞树",
+            "normalizedName": "christmas-tree",
+            "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png",
+            "levels": [
+                {
+                    "id": "5df8a81f8f77747fcf5f5702-1",
+                    "level": 1,
+                    "itemRequirements": [
+                        {
+                            "id": "5df8a81f8f77747fcf5f5702-1-1",
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": [
+                                {
+                                    "type": "boolean",
+                                    "name": "foundInRaid",
+                                    "value": "true"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "5df8a81f8f77747fcf5f5702-1-2",
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": [
+                                {
+                                    "type": "boolean",
+                                    "name": "foundInRaid",
+                                    "value": "true"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "5df8a81f8f77747fcf5f5702-1-3",
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": [
+                                {
+                                    "type": "boolean",
+                                    "name": "foundInRaid",
+                                    "value": "true"
+                                }
+                            ]
+                        }
+                    ],
+                    "stationLevelRequirements": [
+                        {
+                            "id": "5df8a81f8f77747fcf5f5702-1-0",
+                            "station": {
+                                "id": "5d3b396e33c48f02b81cd9f3",
+                                "name": "发电机",
+                                "normalizedName": "generator",
+                                "imageLink": "https://assets.tarkov.dev/station-generator.png"
+                            },
+                            "level": 1
+                        }
+                    ],
+                    "traderRequirements": []
+                }
+            ],
+            "crafts": [
+                {
+                    "id": "5e0756095a20a05b76027357",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2100,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "674da107c512807d1a0e7436",
+                                "name": "Mystery Ranch Terraframe 背包（橄榄绿）",
+                                "normalizedName": "mystery-ranch-terraframe-backpack-olive-drab",
+                                "shortName": "Terraframe",
+                                "width": 5,
+                                "height": 6,
+                                "types": [
+                                    "backpack"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/674da107c512807d1a0e7436-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Mystery_Ranch_Terraframe_backpack_(Olive_Drab)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6589756f5c4f0642a502d54d",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1150,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "68d6662644990caf770b8a2e",
+                                "name": "NL545 (GP) 5.45x39 突击步枪 默认",
+                                "normalizedName": "custom-guns-nl545-gp-545x39-assault-rifle-default",
+                                "shortName": "NL545 GP 默认",
+                                "width": 5,
+                                "height": 2,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/68d6662644990caf770b8a2e-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Custom_Guns_NL545_(GP)_5.45x39_assault_rifle"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "61b9d9deef9a1b5d6a798986",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1900,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5d403f9186f7743cac3f229b",
+                                "name": "Dan Jackiel瓶装威士忌",
+                                "normalizedName": "bottle-of-dan-jackiel-whiskey",
+                                "shortName": "威士忌",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5d403f9186f7743cac3f229b-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bottle_of_Dan_Jackiel_whiskey"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cf7fcc1c957ea840a1c79",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 4300,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 4,
+                            "quantity": 4,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 4,
+                            "quantity": 4,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "6b216760fabd74b6d50ea808",
+                                "name": "HK G3 SEF 7.62x51 battle rifle 默认",
+                                "normalizedName": "hk-g3-sef-762x51-battle-rifle-default",
+                                "shortName": "G3 默认",
+                                "width": 5,
+                                "height": 2,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6b216760fabd74b6d50ea808-icon.webp",
+                                "wikiLink": null
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d199101edf0d9aa0779df",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "656fb0bd7c2d57afe200c0dc",
+                                "name": "SPRTN Elaphros防弹插板",
+                                "normalizedName": "sprtn-elaphros-ballistic-plate",
+                                "shortName": "SPRTN Elaphros",
+                                "width": 2,
+                                "height": 2,
+                                "types": [
+                                    "armorPlate",
+                                    "wearable"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/656fb0bd7c2d57afe200c0dc-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SPRTN_Elaphros_ballistic_plate"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cf73db00eb296170c2e87",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2300,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "6b21671305d1d1631b035372",
+                                "name": "GIAT FAMAS G2 5.56x45 assault rifle 默认",
+                                "normalizedName": "giat-famas-g2-556x45-assault-rifle-default",
+                                "shortName": "FAMAS G2 默认",
+                                "width": 4,
+                                "height": 2,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6b21671305d1d1631b035372-icon.webp",
+                                "wikiLink": null
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d1939b00eb296170c2fa3",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "637b612fb7afa97bfc3d7005",
+                                "name": "SJ12 TGLabs 战斗兴奋剂注射器",
+                                "normalizedName": "sj12-tglabs-combat-stimulant-injector",
+                                "shortName": "SJ12",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/637b612fb7afa97bfc3d7005-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SJ12_TGLabs_combat_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cfc61c1c957ea840a1c8c",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1650,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "689b880fff8b4adc420f5b56",
+                                "name": "Avon M53A1 防毒面具",
+                                "normalizedName": "avon-m53a1-gas-mask",
+                                "shortName": "M53A1",
+                                "width": 2,
+                                "height": 2,
+                                "types": [
+                                    "noFlea",
+                                    "wearable"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/689b880fff8b4adc420f5b56-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Avon_M53A1_gas_mask"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d237e72ddc62f48096743",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2100,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 4,
+                            "quantity": 4,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "674da107c512807d1a0e7436",
+                                "name": "Mystery Ranch Terraframe 背包（橄榄绿）",
+                                "normalizedName": "mystery-ranch-terraframe-backpack-olive-drab",
+                                "shortName": "Terraframe",
+                                "width": 5,
+                                "height": 6,
+                                "types": [
+                                    "backpack"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/674da107c512807d1a0e7436-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Mystery_Ranch_Terraframe_backpack_(Olive_Drab)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "5e0755b97f8ea74cc332bf78",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 3150,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "68d6788b2704678f29096b85",
+                                "name": "AK-308 7.62x51 突击步枪 默认",
+                                "normalizedName": "kalashnikov-ak-308-762x51-assault-rifle-default",
+                                "shortName": "AK-308 默认",
+                                "width": 5,
+                                "height": 2,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/68d6788b2704678f29096b85-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Kalashnikov_AK-308_7.62x51_assault_rifle"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "5fe338e364adb27bb90594be",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1100,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5ed51652f6c34d2cc26336a1",
+                                "name": "M.U.L.E. 兴奋剂注射器",
+                                "normalizedName": "mule-stimulant-injector",
+                                "shortName": "M.U.L.E",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5ed51652f6c34d2cc26336a1-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/M.U.L.E._stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d1abdcd4b3968c0099e0f",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1150,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "58414a16245977599247970a",
+                                "name": "SV-98 7.62x54R 栓动式狙击步枪 默认",
+                                "normalizedName": "sv-98-762x54r-bolt-action-sniper-rifle-default",
+                                "shortName": "SV-98 默认",
+                                "width": 6,
+                                "height": 2,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/58414a16245977599247970a-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SV-98_7.62x54R_bolt-action_sniper_rifle"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d1b40df5b23e4a20cf69c",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 3150,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "63986a38608a960125446db5",
+                                "name": "SR-2M 石楠 9x21 冲锋枪 默认",
+                                "normalizedName": "sr-2m-veresk-9x21-submachine-gun-default",
+                                "shortName": "SR-2M 默认",
+                                "width": 3,
+                                "height": 1,
+                                "types": [
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/63986a38608a960125446db5-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SR-2M_Veresk_9x21_submachine_gun"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cfd0732de1c30c00678ee",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1500,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "67586b7e49c2fa592e0d8ed9",
+                                "name": "盒装奥利维耶沙拉",
+                                "normalizedName": "olivier-salad-box",
+                                "shortName": "沙拉",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586b7e49c2fa592e0d8ed9-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Olivier_salad_box"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "5e0758f99694354c4d2bfd47",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2750,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "68d502e016a16a91e200bbbc",
+                                "name": "AS“巨浪”MOD.4 9x39 特种突击步枪 默认",
+                                "normalizedName": "as-val-mod4-9x39-special-assault-rifle-default",
+                                "shortName": "AS VAL MOD.4 默认",
+                                "width": 4,
+                                "height": 2,
+                                "types": [
+                                    "noFlea",
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/68d502e016a16a91e200bbbc-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/AS_VAL_MOD.4_9x39_special_assault_rifle"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "61b9da93e7304721fe66ab53",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5c0e531d86f7747fa23f4d42",
+                                "name": "SJ6 TGLabs 战斗兴奋剂注射器",
+                                "normalizedName": "sj6-tglabs-combat-stimulant-injector",
+                                "shortName": "SJ6",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5c0e531d86f7747fa23f4d42-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SJ6_TGLabs_combat_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cfc991946f800cc061c16",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 250,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "675ea3d6312c0a5c4e04e317",
+                                "name": "RSP-30 反应式信号弹（烟花）",
+                                "normalizedName": "rsp-30-reactive-signal-cartridge-firework",
+                                "shortName": "烟花",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "gun",
+                                    "noFlea",
+                                    "specialSlot"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/675ea3d6312c0a5c4e04e317-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/RSP-30_reactive_signal_cartridge_(Firework)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cfe65d427f6d4fa063769",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 17510,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 20,
+                            "quantity": 20,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 13,
+                            "quantity": 13,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5c093db286f7740a1b2617e3",
+                                "name": "Mr. Holodilnick保温箱",
+                                "normalizedName": "mr-holodilnick-thermal-bag",
+                                "shortName": "Holodilnick",
+                                "width": 3,
+                                "height": 3,
+                                "types": [
+                                    "container",
+                                    "markedOnly"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5c093db286f7740a1b2617e3-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Mr._Holodilnick_thermal_bag"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "693addffbf53dfaae20dfde9",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 300,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d187791c6f6717d0a676d",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2500,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5ed515f6915ec335206e4152",
+                                "name": "AHF1-M 兴奋剂注射器",
+                                "normalizedName": "ahf1-m-stimulant-injector",
+                                "shortName": "AHF1-M",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5ed515f6915ec335206e4152-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/AHF1-M_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "61b9da10695bdc188002db3a",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2500,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "637b620db7afa97bfc3d7009",
+                                "name": "曲马多注射器",
+                                "normalizedName": "trimadol-stimulant-injector",
+                                "shortName": "曲马多",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/637b620db7afa97bfc3d7009-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Trimadol_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "5fe3394e8a67d12f5f24c8e0",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "590c657e86f77412b013051d",
+                                "name": "Grizzly急救包",
+                                "normalizedName": "grizzly-medical-kit",
+                                "shortName": "Grizzly",
+                                "width": 2,
+                                "height": 2,
+                                "types": [
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/590c657e86f77412b013051d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Grizzly_medical_kit"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d183b13b327204e0b0e4e",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1100,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "66507eabf5ddb0818b085b68",
+                                "name": "2A2-(b-TG) 兴奋剂注射器",
+                                "normalizedName": "2a2-b-tg-stimulant-injector",
+                                "shortName": "2A2-(b-TG)",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/66507eabf5ddb0818b085b68-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/2A2-(b-TG)_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d18e0b00eb296170c2fa1",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 3400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5c10c8fd86f7743d7d706df3",
+                                "name": "肾上腺素注射器",
+                                "normalizedName": "adrenaline-injector",
+                                "shortName": "肾上腺素",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5c10c8fd86f7743d7d706df3-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Adrenaline_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "61b9da6a66f37641c8240014",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 3400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "5c0e534186f7747fa1419867",
+                                "name": "eTG-change 再生兴奋剂注射器",
+                                "normalizedName": "etg-change-regenerative-stimulant-injector",
+                                "shortName": "eTG-c",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "injectors",
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5c0e534186f7747fa1419867-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/ETG-change_regenerative_stimulant_injector"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2cfdfab00eb296170c2eba",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2150,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "655c67ab0d37ca5135388f4b",
+                                "name": "圣诞老人玩偶",
+                                "normalizedName": "ded-moroz-figurine",
+                                "shortName": "圣诞老人",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/655c67ab0d37ca5135388f4b-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ded_Moroz_figurine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d178591c6f6717d0a676c",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 18500,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 8,
+                            "quantity": 8,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 6,
+                            "quantity": 6,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 4,
+                            "quantity": 4,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "6a8c4c7999baf8bd5802f7fe",
+                                "name": "Sudak-Tudak 船用维修工具包",
+                                "normalizedName": "sudak-tudak-marine-repair-kit",
+                                "shortName": "Sudak-Tudak",
+                                "width": 2,
+                                "height": 2,
+                                "types": [
+                                    "noFlea",
+                                    "specialSlot"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6a8c4c7999baf8bd5802f7fe-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Sudak-Tudak_marine_repair_kit"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6b2d17f932de1c30c00679cf",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "6937ed118715e9fd1b0f286d",
+                                "name": "橘子",
+                                "normalizedName": "tangerine",
+                                "shortName": "橘子",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/6937ed118715e9fd1b0f286d-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tangerine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "544fb45d4bdc2dee738b4568",
+                                "name": "Salewa急救包",
+                                "normalizedName": "salewa-first-aid-kit",
+                                "shortName": "Salewa",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "meds",
+                                    "provisions"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/544fb45d4bdc2dee738b4568-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Salewa_first_aid_kit"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "658976555aa97f488d096ca7",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 2400,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 3,
+                            "quantity": 3,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a77486f77412672a1e3f",
+                                "name": "圣诞树装饰球（紫）",
+                                "normalizedName": "christmas-tree-ornament-violet",
+                                "shortName": "紫球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a77486f77412672a1e3f-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "66b6295178bbc0200425f995",
+                                "name": "Stich Profi Stich Defense mod.2 插板胸挂（复合迷彩）",
+                                "normalizedName": "stich-profi-stich-defense-mod2-plate-carrier-multicam",
+                                "shortName": "SD mod.2",
+                                "width": 4,
+                                "height": 3,
+                                "types": [
+                                    "rig",
+                                    "wearable"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/66b6295178bbc0200425f995-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Stich_Profi_Stich_Defense_mod.2_plate_carrier_(MultiCam)"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                },
+                {
+                    "id": "5e0759e73c392e0367260488",
+                    "station": {
+                        "id": "5df8a81f8f77747fcf5f5702",
+                        "name": "圣诞树",
+                        "normalizedName": "christmas-tree",
+                        "imageLink": "https://assets.tarkov.dev/station-christmas-tree.png"
+                    },
+                    "level": 1,
+                    "taskUnlock": null,
+                    "duration": 1950,
+                    "requiredQuestItems": [],
+                    "requiredItems": [
+                        {
+                            "item": {
+                                "id": "5df8a72c86f77412640e2e83",
+                                "name": "圣诞树装饰球（银）",
+                                "normalizedName": "christmas-tree-ornament-silver",
+                                "shortName": "银球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a72c86f77412640e2e83-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "5df8a6a186f77412640e2e80",
+                                "name": "圣诞树装饰球（红）",
+                                "normalizedName": "christmas-tree-ornament-red",
+                                "shortName": "红球",
+                                "width": 1,
+                                "height": 1,
+                                "types": [
+                                    "barter",
+                                    "noFlea"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/5df8a6a186f77412640e2e80-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        },
+                        {
+                            "item": {
+                                "id": "67586c61a0c49554ed0bb4a8",
+                                "name": "SHYSHKA 圣诞树续命药水",
+                                "normalizedName": "shyshka-christmas-tree-life-extender",
+                                "shortName": "SHYSHKA",
+                                "width": 1,
+                                "height": 2,
+                                "types": [
+                                    "barter"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/67586c61a0c49554ed0bb4a8-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SHYSHKA_Christmas_tree_life_extender"
+                            },
+                            "count": 2,
+                            "quantity": 2,
+                            "attributes": []
+                        }
+                    ],
+                    "rewardItems": [
+                        {
+                            "item": {
+                                "id": "68d6bd436be0692f9d08b6eb",
+                                "name": "TKPD 9.3x64 突击卡宾枪 默认",
+                                "normalizedName": "tkpd-93x64-carbine-default",
+                                "shortName": "TKPD 默认",
+                                "width": 6,
+                                "height": 2,
+                                "types": [
+                                    "noFlea",
+                                    "preset"
+                                ],
+                                "iconLink": "https://assets.tarkov.dev/68d6bd436be0692f9d08b6eb-icon.webp",
+                                "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TKPD_9.3x64_carbine"
+                            },
+                            "count": 1,
+                            "quantity": 1,
+                            "attributes": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "id": "6377a9b9a93bde8fa30eb79a",
             "name": "健身区",
             "normalizedName": "gym",
