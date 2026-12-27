@@ -55570,7 +55570,7 @@
                     "targetNames": [
                         "Kaban",
                         "Reshala",
-                        "黑色军团",
+                        "Black\nDivision",
                         "Glukhar",
                         "Killa",
                         "Vengeful Killa",
@@ -55585,7 +55585,7 @@
                         "The Wedge (Labs)",
                         "Big Pipe",
                         "Birdeye",
-                        "黑色军团 保镖",
+                        "黑色军团",
                         "保镖",
                         "Infected Tagilla"
                     ],
@@ -115254,7 +115254,7 @@
                     "optional": false,
                     "targetNames": [
                         "Shturman",
-                        "黑色军团",
+                        "Black\nDivision",
                         "Glukhar",
                         "Killa",
                         "Vengeful Killa",
@@ -120465,8 +120465,8 @@
                     "targetNames": [
                         "掠夺者",
                         "黑色军团",
-                        "黑色军团 保镖",
                         "黑色军团",
+                        "Black\nDivision",
                         "黑色军团"
                     ],
                     "count": 10,
@@ -132051,7 +132051,7 @@
                         "Glukhar Guard (Assault)",
                         "Glukhar Guard (Scout)",
                         "Glukhar Guard (Security)",
-                        "Glukhar 保镖 (Snipe)"
+                        "followerGluharSnipe"
                     ],
                     "count": 4,
                     "shotType": "kill",
@@ -143805,7 +143805,7 @@
                         "Glukhar Guard (Scout)",
                         "Reshala Guard",
                         "Glukhar Guard (Security)",
-                        "Glukhar 保镖 (Snipe)",
+                        "followerGluharSnipe",
                         "Shturman Guard",
                         "保镖 (Assault)",
                         "保镖 (Security)",
