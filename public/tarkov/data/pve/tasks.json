@@ -55570,7 +55570,7 @@
                     "targetNames": [
                         "Kaban",
                         "Reshala",
-                        "Black\nDivision",
+                        "黑色军团",
                         "Glukhar",
                         "Killa",
                         "Vengeful Killa",
@@ -55587,7 +55587,7 @@
                         "Birdeye",
                         "黑色军团",
                         "保镖",
-                        "Infected Tagilla"
+                        "染病 Tagilla"
                     ],
                     "count": 5,
                     "shotType": "kill",
@@ -56275,7 +56275,7 @@
                         },
                         {
                             "id": "6ab60a4d5c0779ba1e0aabad",
-                            "name": "Dogtag USEC",
+                            "name": "USEC 狗牌",
                             "normalizedName": "dogtag-usec-20",
                             "shortName": "USEC",
                             "width": 1,
@@ -56285,7 +56285,7 @@
                                 "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6ab60a4d5c0779ba1e0aabad-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag_USEC"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag"
                         },
                         {
                             "id": "6ab60a252bc101093f05029f",
@@ -58533,7 +58533,7 @@
                     {
                         "item": {
                             "id": "707265736574000000000080",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan) 护颚",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐） 护颚",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan-gunsight",
                             "shortName": "FAST XP 护颚",
                             "width": 2,
@@ -58552,7 +58552,7 @@
                     {
                         "item": {
                             "id": "70726573657400000000001d",
-                            "name": "Ops-Core FAST MT 超级高切头盔（黑色） RAC",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色） RAC",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black-rac",
                             "shortName": "FAST MT RAC",
                             "width": 2,
@@ -58581,7 +58581,7 @@
                         "level": 4,
                         "item": {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -58606,7 +58606,7 @@
                         "level": 4,
                         "item": {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
-                            "name": "Ops-Core FAST头盔多重打击防弹面罩",
+                            "name": "Ops-Core Handgun 防弹面罩",
                             "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
@@ -60861,7 +60861,7 @@
                     {
                         "item": {
                             "id": "707265736574000000000053",
-                            "name": "Saiga-12K 12 铅径自动霰弹枪 COMP M4",
+                            "name": "Saiga-12K 12 铅径自动霰弹枪 CompM4",
                             "normalizedName": "saiga-12k-12ga-automatic-shotgun-compm4",
                             "shortName": "Saiga-12K FA COMP M4",
                             "width": 6,
@@ -60907,7 +60907,7 @@
                         "level": 4,
                         "item": {
                             "id": "707265736574000000000053",
-                            "name": "Saiga-12K 12 铅径自动霰弹枪 COMP M4",
+                            "name": "Saiga-12K 12 铅径自动霰弹枪 CompM4",
                             "normalizedName": "saiga-12k-12ga-automatic-shotgun-compm4",
                             "shortName": "Saiga-12K FA COMP M4",
                             "width": 6,
@@ -62636,7 +62636,7 @@
                     "containsAll": [
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
-                            "name": "Surefire SOCOM556-RC2 5.56x45消音器",
+                            "name": "Surefire SOCOM556-RC2 5.56x45 消音器（深土色）",
                             "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
@@ -62998,7 +62998,7 @@
                         [
                             {
                                 "id": "5a16b9fffcdbcb0176308b34",
-                                "name": "Ops-Core FAST RAC 耳机",
+                                "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                                 "normalizedName": "ops-core-fast-rac-headset-tan",
                                 "shortName": "RAC",
                                 "width": 2,
@@ -64321,9 +64321,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -64331,7 +64331,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5e4bfc1586f774264f7582d3",
@@ -64576,7 +64576,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -64634,7 +64634,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -64690,7 +64690,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -67189,7 +67189,7 @@
                         },
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -69393,7 +69393,7 @@
                     "containsAll": [
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -69406,7 +69406,7 @@
                         },
                         {
                             "id": "58d39b0386f77443380bf13c",
-                            "name": "Aimpoint Micro瞄具垫高器",
+                            "name": "Aimpoint Micro 增高座",
                             "normalizedName": "aimpoint-micro-spacer-high",
                             "shortName": "AMSH",
                             "width": 1,
@@ -76037,7 +76037,7 @@
                         "Zryachiy",
                         "Vengeful Killa",
                         "Shadow of Tagilla",
-                        "Infected Tagilla",
+                        "染病 Tagilla",
                         "Labyrinth Guard"
                     ],
                     "count": 5,
@@ -79544,7 +79544,7 @@
                     "optional": false,
                     "targetNames": [
                         "Tagilla",
-                        "Infected Tagilla"
+                        "染病 Tagilla"
                     ],
                     "count": 1,
                     "shotType": "kill",
@@ -104302,7 +104302,7 @@
                         [
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
-                                "name": "UNTAR头盔",
+                                "name": "USGI PASGT 头盔 (UNTAR)",
                                 "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
@@ -104574,7 +104574,7 @@
                         [
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
-                                "name": "UNTAR头盔",
+                                "name": "USGI PASGT 头盔 (UNTAR)",
                                 "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
@@ -104846,7 +104846,7 @@
                         [
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
-                                "name": "UNTAR头盔",
+                                "name": "USGI PASGT 头盔 (UNTAR)",
                                 "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
@@ -105123,7 +105123,7 @@
                         [
                             {
                                 "id": "5aa7d03ae5b5b00016327db5",
-                                "name": "UNTAR头盔",
+                                "name": "USGI PASGT 头盔 (UNTAR)",
                                 "normalizedName": "usgi-pasgt-helmet-untar",
                                 "shortName": "UNTAR",
                                 "width": 2,
@@ -105168,7 +105168,7 @@
                     {
                         "item": {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -107689,7 +107689,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -107703,7 +107703,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -107745,7 +107745,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -108168,9 +108168,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -108178,7 +108178,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "697c79b1daf4828686033fcb",
@@ -108539,7 +108539,7 @@
                         },
                         {
                             "id": "6a8462325494d3719f000824",
-                            "name": "Devtac 浪人防弹头盔（橄榄色）",
+                            "name": "Devtac 浪人防弹头盔（塑料绿）",
                             "normalizedName": "devtac-ronin-ballistic-helmet-green-plastic",
                             "shortName": "浪人",
                             "width": 2,
@@ -108780,7 +108780,7 @@
                         },
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
-                            "name": "Ops-Core FAST RAC 耳机",
+                            "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                             "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
@@ -109683,9 +109683,9 @@
                         },
                         {
                             "id": "5a16b672fcdbcb001912fa83",
-                            "name": "Ops-Core FAST护目罩",
+                            "name": "Ops-Core FAST 护目罩",
                             "normalizedName": "ops-core-fast-visor",
-                            "shortName": "F护目罩",
+                            "shortName": "FAST护目",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -113557,7 +113557,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -113772,7 +113772,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -115254,7 +115254,7 @@
                     "optional": false,
                     "targetNames": [
                         "Shturman",
-                        "Black\nDivision",
+                        "黑色军团",
                         "Glukhar",
                         "Killa",
                         "Vengeful Killa",
@@ -120466,7 +120466,7 @@
                         "掠夺者",
                         "黑色军团",
                         "黑色军团",
-                        "Black\nDivision",
+                        "黑色军团",
                         "黑色军团"
                     ],
                     "count": 10,
@@ -121342,7 +121342,7 @@
                         },
                         {
                             "id": "6ab60a4d5c0779ba1e0aabad",
-                            "name": "Dogtag USEC",
+                            "name": "USEC 狗牌",
                             "normalizedName": "dogtag-usec-20",
                             "shortName": "USEC",
                             "width": 1,
@@ -121352,7 +121352,7 @@
                                 "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6ab60a4d5c0779ba1e0aabad-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag_USEC"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag"
                         },
                         {
                             "id": "6ab60a57615ae75bdd0e39ce",
@@ -123126,7 +123126,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -123141,7 +123141,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -123184,7 +123184,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -123354,9 +123354,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -123364,7 +123364,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5d6d3716a4b9361bc8618872",
@@ -131126,7 +131126,7 @@
                     "exitStatus": [
                         "幸存"
                     ],
-                    "exitName": "通往军事基地的载具撤离点",
+                    "exitName": "通往储备站的路（载具撤离点）",
                     "count": 1,
                     "requiredKeys": null
                 },
@@ -135615,9 +135615,9 @@
                     "containsAll": [
                         {
                             "id": "5fbb978207e8a97d1f0902d3",
-                            "name": "KRISS Vector Mk.5 模块化导轨",
+                            "name": "KRISS Vector MK5 模块化导轨",
                             "normalizedName": "kriss-vector-mk5-modular-rail",
-                            "shortName": "Mk.5",
+                            "shortName": "MK5",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -161648,7 +161648,7 @@
                         },
                         {
                             "id": "5a16ba61fcdbcb098008728a",
-                            "name": "Ops-Core FAST GUNSIGHT护颚",
+                            "name": "Ops-Core FAST Gunsight 护颚（复合迷彩）",
                             "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
@@ -161661,9 +161661,9 @@
                         },
                         {
                             "id": "5a16badafcdbcb001865f72d",
-                            "name": "Ops-Core Fast侧甲",
+                            "name": "Ops-Core FAST 侧甲",
                             "normalizedName": "ops-core-fast-side-armor",
-                            "shortName": "侧甲",
+                            "shortName": "FAST侧甲",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -161674,9 +161674,9 @@
                         },
                         {
                             "id": "5a16b672fcdbcb001912fa83",
-                            "name": "Ops-Core FAST护目罩",
+                            "name": "Ops-Core FAST 护目罩",
                             "normalizedName": "ops-core-fast-visor",
-                            "shortName": "F护目罩",
+                            "shortName": "FAST护目",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -161688,7 +161688,7 @@
                         },
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
-                            "name": "Ops-Core FAST头盔多重打击防弹面罩",
+                            "name": "Ops-Core Handgun 防弹面罩",
                             "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
@@ -162062,7 +162062,7 @@
                         },
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
-                            "name": "Ops-Core FAST RAC 耳机",
+                            "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                             "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
@@ -168534,7 +168534,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -168549,7 +168549,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -168592,7 +168592,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -169191,9 +169191,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -169201,7 +169201,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5d6d3716a4b9361bc8618872",
@@ -170578,7 +170578,7 @@
                         },
                         {
                             "id": "661e52e29c8b4dadef008577",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把（黑色）",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -170587,11 +170587,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52e29c8b4dadef008577-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "661e53149c8b4dadef008579",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -170600,11 +170600,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e53149c8b4dadef008579-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "558032614bdc2de7118b4585",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
@@ -170613,11 +170613,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/558032614bdc2de7118b4585-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157be86f77403c74b2bb6",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
@@ -170626,11 +170626,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157be86f77403c74b2bb6-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157c886f774032749fb06",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（哑光灰）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
@@ -170639,11 +170639,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157c886f774032749fb06-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Stealth_Grey)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "661e52415be02310ed07a07a",
-                            "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -170656,7 +170656,7 @@
                         },
                         {
                             "id": "661e52b5b099f32c28003586",
-                            "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -170665,7 +170665,7 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52b5b099f32c28003586-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip"
                         },
                         {
                             "id": "5f6340d3ca442212f4047eb2",
@@ -172116,7 +172116,7 @@
                             "id": "617130016c780c1e710c9a24",
                             "name": "HK417/G28 7.62x51 10发弹匣",
                             "normalizedName": "hk417g28-762x51-10-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -172129,7 +172129,7 @@
                             "id": "617131a4568c120fdd29482d",
                             "name": "HK417/G28 7.62x51 20发弹匣",
                             "normalizedName": "hk417g28-762x51-20-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 2,
                             "types": [
@@ -173169,7 +173169,7 @@
                         },
                         {
                             "id": "625ff3046d721f05d93bf2ee",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-11-shell-magazine",
                             "shortName": "M3x11",
                             "width": 3,
@@ -173182,7 +173182,7 @@
                         },
                         {
                             "id": "625ff31daaaa8c1130599f64",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-13-shell-magazine",
                             "shortName": "M3x13",
                             "width": 4,
@@ -173195,7 +173195,7 @@
                         },
                         {
                             "id": "625ff2eb9f5537057932257d",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-9-shell-magazine",
                             "shortName": "M3x9",
                             "width": 3,
@@ -174848,7 +174848,7 @@
                         },
                         {
                             "id": "58d39d3d86f77445bb794ae7",
-                            "name": "Aimpoint Micro瞄具基座",
+                            "name": "Aimpoint Micro 标准基座",
                             "normalizedName": "aimpoint-micro-standard-mount",
                             "shortName": "AMM",
                             "width": 1,
@@ -174861,7 +174861,7 @@
                         },
                         {
                             "id": "616554fe50224f204c1da2aa",
-                            "name": "Aimpoint Micro H-2瞄具基座",
+                            "name": "Aimpoint Micro H-2 标准基座",
                             "normalizedName": "aimpoint-micro-h-2-standard-mount",
                             "shortName": "H-2",
                             "width": 1,
@@ -174874,7 +174874,7 @@
                         },
                         {
                             "id": "5c7d55f52e221644f31bff6a",
-                            "name": "Aimpoint LRP COMP M4瞄具基座",
+                            "name": "Aimpoint CompM4/PRO LRP 基座",
                             "normalizedName": "aimpoint-compm4pro-lrp-mount",
                             "shortName": "LRP",
                             "width": 1,
@@ -174887,7 +174887,7 @@
                         },
                         {
                             "id": "616584766ef05c2ce828ef57",
-                            "name": "Aimpoint QRP2 CompM4/PRO反射式瞄具基座",
+                            "name": "Aimpoint CompM4/PRO QRP2 基座",
                             "normalizedName": "aimpoint-compm4pro-qrp2-mount",
                             "shortName": "QRP2",
                             "width": 1,
@@ -175433,7 +175433,7 @@
                         },
                         {
                             "id": "58d39b0386f77443380bf13c",
-                            "name": "Aimpoint Micro瞄具垫高器",
+                            "name": "Aimpoint Micro 增高座",
                             "normalizedName": "aimpoint-micro-spacer-high",
                             "shortName": "AMSH",
                             "width": 1,
@@ -175446,7 +175446,7 @@
                         },
                         {
                             "id": "5c7d560b2e22160bc12c6139",
-                            "name": "标准Aimpont瞄具垫高器",
+                            "name": "Aimpont 标准增高座",
                             "normalizedName": "aimpoint-standard-spacer",
                             "shortName": "AMSS",
                             "width": 1,
@@ -176187,7 +176187,7 @@
                         },
                         {
                             "id": "5d024f5cd7ad1a04a067e91a",
-                            "name": "Arbalet Patriot K+W基座",
+                            "name": "Arbalet Patriot K+W 莫辛步枪导轨基座",
                             "normalizedName": "mosin-rifle-arbalet-patriot-kw-rail-mount",
                             "shortName": "Patriot K+W",
                             "width": 1,
@@ -177591,9 +177591,9 @@
                         },
                         {
                             "id": "5fbb978207e8a97d1f0902d3",
-                            "name": "KRISS Vector Mk.5 模块化导轨",
+                            "name": "KRISS Vector MK5 模块化导轨",
                             "normalizedName": "kriss-vector-mk5-modular-rail",
-                            "shortName": "Mk.5",
+                            "shortName": "MK5",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -178857,7 +178857,7 @@
                             "id": "6529370c405a5f51dd023db8",
                             "name": "Magpul MOE SL-K AR-15 枪托（黄褐色）",
                             "normalizedName": "ar-15-magpul-moe-sl-k-buttstock-coyote-tan",
-                            "shortName": "MOE SL-K",
+                            "shortName": "SL-K",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -190312,7 +190312,7 @@
                         },
                         {
                             "id": "5c7954d52e221600106f4cc7",
-                            "name": "Gemtech One直接螺纹安装转接器",
+                            "name": "Gemtech ONE 直接螺纹接器",
                             "normalizedName": "gemtech-one-direct-thread-mount-adapter",
                             "shortName": "ONE转接器",
                             "width": 1,
@@ -190377,7 +190377,7 @@
                         },
                         {
                             "id": "5fc4b992187fea44d52edaa9",
-                            "name": "SilencerCo Omega 45k直螺纹转接器",
+                            "name": "SilencerCo Omega 45k 直接螺纹转接器",
                             "normalizedName": "silencerco-omega-45k-direct-thread-mount-adapter",
                             "shortName": "DT Omega",
                             "width": 1,
@@ -190390,7 +190390,7 @@
                         },
                         {
                             "id": "5fc4b97bab884124df0cd5e3",
-                            "name": "SilencerCo Omega 45k Piston转接器",
+                            "name": "SilencerCo Omega 45k 活塞接口转接器",
                             "normalizedName": "silencerco-omega-45k-piston-mount-adapter",
                             "shortName": "PM Omega",
                             "width": 1,
@@ -191461,7 +191461,7 @@
                         },
                         {
                             "id": "5de8f2d5b74cd90030650c72",
-                            "name": "B&T MP9 9x19毫米声音抑制器",
+                            "name": "B&T MP9 9x19 消音器",
                             "normalizedName": "mp9-9x19-sound-suppressor",
                             "shortName": "MP9",
                             "width": 2,
@@ -191629,7 +191629,7 @@
                         },
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
-                            "name": "Surefire SOCOM556-RC2 5.56x45消音器",
+                            "name": "Surefire SOCOM556-RC2 5.56x45 消音器（深土色）",
                             "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
@@ -192305,9 +192305,9 @@
                         },
                         {
                             "id": "5c7d55de2e221644f31bff68",
-                            "name": "Aimpoint COMP M4反射式瞄具",
+                            "name": "Aimpoint Comp M4 反射式瞄具",
                             "normalizedName": "aimpoint-compm4-reflex-sight",
-                            "shortName": "COMP M4",
+                            "shortName": "CompM4",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -192474,7 +192474,7 @@
                         },
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -195205,7 +195205,7 @@
                         },
                         {
                             "id": "6ab60a4d5c0779ba1e0aabad",
-                            "name": "Dogtag USEC",
+                            "name": "USEC 狗牌",
                             "normalizedName": "dogtag-usec-20",
                             "shortName": "USEC",
                             "width": 1,
@@ -195215,7 +195215,7 @@
                                 "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6ab60a4d5c0779ba1e0aabad-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag_USEC"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag"
                         },
                         {
                             "id": "6aa2d537cfc9b36b300da067",
@@ -206393,7 +206393,7 @@
                         },
                         {
                             "id": "5a16ba61fcdbcb098008728a",
-                            "name": "Ops-Core FAST GUNSIGHT护颚",
+                            "name": "Ops-Core FAST Gunsight 护颚（复合迷彩）",
                             "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
@@ -206406,9 +206406,9 @@
                         },
                         {
                             "id": "5a16badafcdbcb001865f72d",
-                            "name": "Ops-Core Fast侧甲",
+                            "name": "Ops-Core FAST 侧甲",
                             "normalizedName": "ops-core-fast-side-armor",
-                            "shortName": "侧甲",
+                            "shortName": "FAST侧甲",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -206419,9 +206419,9 @@
                         },
                         {
                             "id": "5a16b672fcdbcb001912fa83",
-                            "name": "Ops-Core FAST护目罩",
+                            "name": "Ops-Core FAST 护目罩",
                             "normalizedName": "ops-core-fast-visor",
-                            "shortName": "F护目罩",
+                            "shortName": "FAST护目",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -206433,7 +206433,7 @@
                         },
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
-                            "name": "Ops-Core FAST头盔多重打击防弹面罩",
+                            "name": "Ops-Core Handgun 防弹面罩",
                             "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
@@ -206807,7 +206807,7 @@
                         },
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
-                            "name": "Ops-Core FAST RAC 耳机",
+                            "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                             "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
@@ -213279,7 +213279,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -213294,7 +213294,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -213337,7 +213337,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -213936,9 +213936,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -213946,7 +213946,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5d6d3716a4b9361bc8618872",
@@ -215323,7 +215323,7 @@
                         },
                         {
                             "id": "661e52e29c8b4dadef008577",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把（黑色）",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -215332,11 +215332,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52e29c8b4dadef008577-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "661e53149c8b4dadef008579",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -215345,11 +215345,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e53149c8b4dadef008579-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "558032614bdc2de7118b4585",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
@@ -215358,11 +215358,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/558032614bdc2de7118b4585-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157be86f77403c74b2bb6",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
@@ -215371,11 +215371,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157be86f77403c74b2bb6-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157c886f774032749fb06",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（哑光灰）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
@@ -215384,11 +215384,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157c886f774032749fb06-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Stealth_Grey)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "661e52415be02310ed07a07a",
-                            "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -215401,7 +215401,7 @@
                         },
                         {
                             "id": "661e52b5b099f32c28003586",
-                            "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -215410,7 +215410,7 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52b5b099f32c28003586-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip"
                         },
                         {
                             "id": "5f6340d3ca442212f4047eb2",
@@ -216861,7 +216861,7 @@
                             "id": "617130016c780c1e710c9a24",
                             "name": "HK417/G28 7.62x51 10发弹匣",
                             "normalizedName": "hk417g28-762x51-10-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -216874,7 +216874,7 @@
                             "id": "617131a4568c120fdd29482d",
                             "name": "HK417/G28 7.62x51 20发弹匣",
                             "normalizedName": "hk417g28-762x51-20-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 2,
                             "types": [
@@ -217914,7 +217914,7 @@
                         },
                         {
                             "id": "625ff3046d721f05d93bf2ee",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-11-shell-magazine",
                             "shortName": "M3x11",
                             "width": 3,
@@ -217927,7 +217927,7 @@
                         },
                         {
                             "id": "625ff31daaaa8c1130599f64",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-13-shell-magazine",
                             "shortName": "M3x13",
                             "width": 4,
@@ -217940,7 +217940,7 @@
                         },
                         {
                             "id": "625ff2eb9f5537057932257d",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-9-shell-magazine",
                             "shortName": "M3x9",
                             "width": 3,
@@ -219593,7 +219593,7 @@
                         },
                         {
                             "id": "58d39d3d86f77445bb794ae7",
-                            "name": "Aimpoint Micro瞄具基座",
+                            "name": "Aimpoint Micro 标准基座",
                             "normalizedName": "aimpoint-micro-standard-mount",
                             "shortName": "AMM",
                             "width": 1,
@@ -219606,7 +219606,7 @@
                         },
                         {
                             "id": "616554fe50224f204c1da2aa",
-                            "name": "Aimpoint Micro H-2瞄具基座",
+                            "name": "Aimpoint Micro H-2 标准基座",
                             "normalizedName": "aimpoint-micro-h-2-standard-mount",
                             "shortName": "H-2",
                             "width": 1,
@@ -219619,7 +219619,7 @@
                         },
                         {
                             "id": "5c7d55f52e221644f31bff6a",
-                            "name": "Aimpoint LRP COMP M4瞄具基座",
+                            "name": "Aimpoint CompM4/PRO LRP 基座",
                             "normalizedName": "aimpoint-compm4pro-lrp-mount",
                             "shortName": "LRP",
                             "width": 1,
@@ -219632,7 +219632,7 @@
                         },
                         {
                             "id": "616584766ef05c2ce828ef57",
-                            "name": "Aimpoint QRP2 CompM4/PRO反射式瞄具基座",
+                            "name": "Aimpoint CompM4/PRO QRP2 基座",
                             "normalizedName": "aimpoint-compm4pro-qrp2-mount",
                             "shortName": "QRP2",
                             "width": 1,
@@ -220178,7 +220178,7 @@
                         },
                         {
                             "id": "58d39b0386f77443380bf13c",
-                            "name": "Aimpoint Micro瞄具垫高器",
+                            "name": "Aimpoint Micro 增高座",
                             "normalizedName": "aimpoint-micro-spacer-high",
                             "shortName": "AMSH",
                             "width": 1,
@@ -220191,7 +220191,7 @@
                         },
                         {
                             "id": "5c7d560b2e22160bc12c6139",
-                            "name": "标准Aimpont瞄具垫高器",
+                            "name": "Aimpont 标准增高座",
                             "normalizedName": "aimpoint-standard-spacer",
                             "shortName": "AMSS",
                             "width": 1,
@@ -220932,7 +220932,7 @@
                         },
                         {
                             "id": "5d024f5cd7ad1a04a067e91a",
-                            "name": "Arbalet Patriot K+W基座",
+                            "name": "Arbalet Patriot K+W 莫辛步枪导轨基座",
                             "normalizedName": "mosin-rifle-arbalet-patriot-kw-rail-mount",
                             "shortName": "Patriot K+W",
                             "width": 1,
@@ -222336,9 +222336,9 @@
                         },
                         {
                             "id": "5fbb978207e8a97d1f0902d3",
-                            "name": "KRISS Vector Mk.5 模块化导轨",
+                            "name": "KRISS Vector MK5 模块化导轨",
                             "normalizedName": "kriss-vector-mk5-modular-rail",
-                            "shortName": "Mk.5",
+                            "shortName": "MK5",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -223602,7 +223602,7 @@
                             "id": "6529370c405a5f51dd023db8",
                             "name": "Magpul MOE SL-K AR-15 枪托（黄褐色）",
                             "normalizedName": "ar-15-magpul-moe-sl-k-buttstock-coyote-tan",
-                            "shortName": "MOE SL-K",
+                            "shortName": "SL-K",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -235057,7 +235057,7 @@
                         },
                         {
                             "id": "5c7954d52e221600106f4cc7",
-                            "name": "Gemtech One直接螺纹安装转接器",
+                            "name": "Gemtech ONE 直接螺纹接器",
                             "normalizedName": "gemtech-one-direct-thread-mount-adapter",
                             "shortName": "ONE转接器",
                             "width": 1,
@@ -235122,7 +235122,7 @@
                         },
                         {
                             "id": "5fc4b992187fea44d52edaa9",
-                            "name": "SilencerCo Omega 45k直螺纹转接器",
+                            "name": "SilencerCo Omega 45k 直接螺纹转接器",
                             "normalizedName": "silencerco-omega-45k-direct-thread-mount-adapter",
                             "shortName": "DT Omega",
                             "width": 1,
@@ -235135,7 +235135,7 @@
                         },
                         {
                             "id": "5fc4b97bab884124df0cd5e3",
-                            "name": "SilencerCo Omega 45k Piston转接器",
+                            "name": "SilencerCo Omega 45k 活塞接口转接器",
                             "normalizedName": "silencerco-omega-45k-piston-mount-adapter",
                             "shortName": "PM Omega",
                             "width": 1,
@@ -236206,7 +236206,7 @@
                         },
                         {
                             "id": "5de8f2d5b74cd90030650c72",
-                            "name": "B&T MP9 9x19毫米声音抑制器",
+                            "name": "B&T MP9 9x19 消音器",
                             "normalizedName": "mp9-9x19-sound-suppressor",
                             "shortName": "MP9",
                             "width": 2,
@@ -236374,7 +236374,7 @@
                         },
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
-                            "name": "Surefire SOCOM556-RC2 5.56x45消音器",
+                            "name": "Surefire SOCOM556-RC2 5.56x45 消音器（深土色）",
                             "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
@@ -237050,9 +237050,9 @@
                         },
                         {
                             "id": "5c7d55de2e221644f31bff68",
-                            "name": "Aimpoint COMP M4反射式瞄具",
+                            "name": "Aimpoint Comp M4 反射式瞄具",
                             "normalizedName": "aimpoint-compm4-reflex-sight",
-                            "shortName": "COMP M4",
+                            "shortName": "CompM4",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -237219,7 +237219,7 @@
                         },
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -252863,7 +252863,7 @@
                         },
                         {
                             "id": "5a16ba61fcdbcb098008728a",
-                            "name": "Ops-Core FAST GUNSIGHT护颚",
+                            "name": "Ops-Core FAST Gunsight 护颚（复合迷彩）",
                             "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
@@ -252876,9 +252876,9 @@
                         },
                         {
                             "id": "5a16badafcdbcb001865f72d",
-                            "name": "Ops-Core Fast侧甲",
+                            "name": "Ops-Core FAST 侧甲",
                             "normalizedName": "ops-core-fast-side-armor",
-                            "shortName": "侧甲",
+                            "shortName": "FAST侧甲",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -252889,9 +252889,9 @@
                         },
                         {
                             "id": "5a16b672fcdbcb001912fa83",
-                            "name": "Ops-Core FAST护目罩",
+                            "name": "Ops-Core FAST 护目罩",
                             "normalizedName": "ops-core-fast-visor",
-                            "shortName": "F护目罩",
+                            "shortName": "FAST护目",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -252903,7 +252903,7 @@
                         },
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
-                            "name": "Ops-Core FAST头盔多重打击防弹面罩",
+                            "name": "Ops-Core Handgun 防弹面罩",
                             "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
@@ -253277,7 +253277,7 @@
                         },
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
-                            "name": "Ops-Core FAST RAC 耳机",
+                            "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                             "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
@@ -259749,7 +259749,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -259764,7 +259764,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -259807,7 +259807,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -260406,9 +260406,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -260416,7 +260416,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5d6d3716a4b9361bc8618872",
@@ -261793,7 +261793,7 @@
                         },
                         {
                             "id": "661e52e29c8b4dadef008577",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把（黑色）",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -261802,11 +261802,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52e29c8b4dadef008577-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "661e53149c8b4dadef008579",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -261815,11 +261815,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e53149c8b4dadef008579-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "558032614bdc2de7118b4585",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
@@ -261828,11 +261828,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/558032614bdc2de7118b4585-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157be86f77403c74b2bb6",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
@@ -261841,11 +261841,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157be86f77403c74b2bb6-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157c886f774032749fb06",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（哑光灰）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
@@ -261854,11 +261854,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157c886f774032749fb06-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Stealth_Grey)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "661e52415be02310ed07a07a",
-                            "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -261871,7 +261871,7 @@
                         },
                         {
                             "id": "661e52b5b099f32c28003586",
-                            "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -261880,7 +261880,7 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52b5b099f32c28003586-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip"
                         },
                         {
                             "id": "5f6340d3ca442212f4047eb2",
@@ -263331,7 +263331,7 @@
                             "id": "617130016c780c1e710c9a24",
                             "name": "HK417/G28 7.62x51 10发弹匣",
                             "normalizedName": "hk417g28-762x51-10-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -263344,7 +263344,7 @@
                             "id": "617131a4568c120fdd29482d",
                             "name": "HK417/G28 7.62x51 20发弹匣",
                             "normalizedName": "hk417g28-762x51-20-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 2,
                             "types": [
@@ -264384,7 +264384,7 @@
                         },
                         {
                             "id": "625ff3046d721f05d93bf2ee",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-11-shell-magazine",
                             "shortName": "M3x11",
                             "width": 3,
@@ -264397,7 +264397,7 @@
                         },
                         {
                             "id": "625ff31daaaa8c1130599f64",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-13-shell-magazine",
                             "shortName": "M3x13",
                             "width": 4,
@@ -264410,7 +264410,7 @@
                         },
                         {
                             "id": "625ff2eb9f5537057932257d",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-9-shell-magazine",
                             "shortName": "M3x9",
                             "width": 3,
@@ -266063,7 +266063,7 @@
                         },
                         {
                             "id": "58d39d3d86f77445bb794ae7",
-                            "name": "Aimpoint Micro瞄具基座",
+                            "name": "Aimpoint Micro 标准基座",
                             "normalizedName": "aimpoint-micro-standard-mount",
                             "shortName": "AMM",
                             "width": 1,
@@ -266076,7 +266076,7 @@
                         },
                         {
                             "id": "616554fe50224f204c1da2aa",
-                            "name": "Aimpoint Micro H-2瞄具基座",
+                            "name": "Aimpoint Micro H-2 标准基座",
                             "normalizedName": "aimpoint-micro-h-2-standard-mount",
                             "shortName": "H-2",
                             "width": 1,
@@ -266089,7 +266089,7 @@
                         },
                         {
                             "id": "5c7d55f52e221644f31bff6a",
-                            "name": "Aimpoint LRP COMP M4瞄具基座",
+                            "name": "Aimpoint CompM4/PRO LRP 基座",
                             "normalizedName": "aimpoint-compm4pro-lrp-mount",
                             "shortName": "LRP",
                             "width": 1,
@@ -266102,7 +266102,7 @@
                         },
                         {
                             "id": "616584766ef05c2ce828ef57",
-                            "name": "Aimpoint QRP2 CompM4/PRO反射式瞄具基座",
+                            "name": "Aimpoint CompM4/PRO QRP2 基座",
                             "normalizedName": "aimpoint-compm4pro-qrp2-mount",
                             "shortName": "QRP2",
                             "width": 1,
@@ -266648,7 +266648,7 @@
                         },
                         {
                             "id": "58d39b0386f77443380bf13c",
-                            "name": "Aimpoint Micro瞄具垫高器",
+                            "name": "Aimpoint Micro 增高座",
                             "normalizedName": "aimpoint-micro-spacer-high",
                             "shortName": "AMSH",
                             "width": 1,
@@ -266661,7 +266661,7 @@
                         },
                         {
                             "id": "5c7d560b2e22160bc12c6139",
-                            "name": "标准Aimpont瞄具垫高器",
+                            "name": "Aimpont 标准增高座",
                             "normalizedName": "aimpoint-standard-spacer",
                             "shortName": "AMSS",
                             "width": 1,
@@ -267402,7 +267402,7 @@
                         },
                         {
                             "id": "5d024f5cd7ad1a04a067e91a",
-                            "name": "Arbalet Patriot K+W基座",
+                            "name": "Arbalet Patriot K+W 莫辛步枪导轨基座",
                             "normalizedName": "mosin-rifle-arbalet-patriot-kw-rail-mount",
                             "shortName": "Patriot K+W",
                             "width": 1,
@@ -268806,9 +268806,9 @@
                         },
                         {
                             "id": "5fbb978207e8a97d1f0902d3",
-                            "name": "KRISS Vector Mk.5 模块化导轨",
+                            "name": "KRISS Vector MK5 模块化导轨",
                             "normalizedName": "kriss-vector-mk5-modular-rail",
-                            "shortName": "Mk.5",
+                            "shortName": "MK5",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -270072,7 +270072,7 @@
                             "id": "6529370c405a5f51dd023db8",
                             "name": "Magpul MOE SL-K AR-15 枪托（黄褐色）",
                             "normalizedName": "ar-15-magpul-moe-sl-k-buttstock-coyote-tan",
-                            "shortName": "MOE SL-K",
+                            "shortName": "SL-K",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -281527,7 +281527,7 @@
                         },
                         {
                             "id": "5c7954d52e221600106f4cc7",
-                            "name": "Gemtech One直接螺纹安装转接器",
+                            "name": "Gemtech ONE 直接螺纹接器",
                             "normalizedName": "gemtech-one-direct-thread-mount-adapter",
                             "shortName": "ONE转接器",
                             "width": 1,
@@ -281592,7 +281592,7 @@
                         },
                         {
                             "id": "5fc4b992187fea44d52edaa9",
-                            "name": "SilencerCo Omega 45k直螺纹转接器",
+                            "name": "SilencerCo Omega 45k 直接螺纹转接器",
                             "normalizedName": "silencerco-omega-45k-direct-thread-mount-adapter",
                             "shortName": "DT Omega",
                             "width": 1,
@@ -281605,7 +281605,7 @@
                         },
                         {
                             "id": "5fc4b97bab884124df0cd5e3",
-                            "name": "SilencerCo Omega 45k Piston转接器",
+                            "name": "SilencerCo Omega 45k 活塞接口转接器",
                             "normalizedName": "silencerco-omega-45k-piston-mount-adapter",
                             "shortName": "PM Omega",
                             "width": 1,
@@ -282676,7 +282676,7 @@
                         },
                         {
                             "id": "5de8f2d5b74cd90030650c72",
-                            "name": "B&T MP9 9x19毫米声音抑制器",
+                            "name": "B&T MP9 9x19 消音器",
                             "normalizedName": "mp9-9x19-sound-suppressor",
                             "shortName": "MP9",
                             "width": 2,
@@ -282844,7 +282844,7 @@
                         },
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
-                            "name": "Surefire SOCOM556-RC2 5.56x45消音器",
+                            "name": "Surefire SOCOM556-RC2 5.56x45 消音器（深土色）",
                             "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
@@ -283520,9 +283520,9 @@
                         },
                         {
                             "id": "5c7d55de2e221644f31bff68",
-                            "name": "Aimpoint COMP M4反射式瞄具",
+                            "name": "Aimpoint Comp M4 反射式瞄具",
                             "normalizedName": "aimpoint-compm4-reflex-sight",
-                            "shortName": "COMP M4",
+                            "shortName": "CompM4",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -283689,7 +283689,7 @@
                         },
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -286408,7 +286408,7 @@
                         },
                         {
                             "id": "6ab60a4d5c0779ba1e0aabad",
-                            "name": "Dogtag USEC",
+                            "name": "USEC 狗牌",
                             "normalizedName": "dogtag-usec-20",
                             "shortName": "USEC",
                             "width": 1,
@@ -286418,7 +286418,7 @@
                                 "noFlea"
                             ],
                             "iconLink": "https://assets.tarkov.dev/6ab60a4d5c0779ba1e0aabad-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag_USEC"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dogtag"
                         },
                         {
                             "id": "6aa2d537cfc9b36b300da067",
@@ -304955,7 +304955,7 @@
                         },
                         {
                             "id": "5a16ba61fcdbcb098008728a",
-                            "name": "Ops-Core FAST GUNSIGHT护颚",
+                            "name": "Ops-Core FAST Gunsight 护颚（复合迷彩）",
                             "normalizedName": "ops-core-fast-gunsight-mandible-multicam",
                             "shortName": "护颚",
                             "width": 2,
@@ -304968,9 +304968,9 @@
                         },
                         {
                             "id": "5a16badafcdbcb001865f72d",
-                            "name": "Ops-Core Fast侧甲",
+                            "name": "Ops-Core FAST 侧甲",
                             "normalizedName": "ops-core-fast-side-armor",
-                            "shortName": "侧甲",
+                            "shortName": "FAST侧甲",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -304981,9 +304981,9 @@
                         },
                         {
                             "id": "5a16b672fcdbcb001912fa83",
-                            "name": "Ops-Core FAST护目罩",
+                            "name": "Ops-Core FAST 护目罩",
                             "normalizedName": "ops-core-fast-visor",
-                            "shortName": "F护目罩",
+                            "shortName": "FAST护目",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -304995,7 +304995,7 @@
                         },
                         {
                             "id": "5a16b7e1fcdbcb00165aa6c9",
-                            "name": "Ops-Core FAST头盔多重打击防弹面罩",
+                            "name": "Ops-Core Handgun 防弹面罩",
                             "normalizedName": "ops-core-handgun-face-shield",
                             "shortName": "FAST面罩",
                             "width": 2,
@@ -305369,7 +305369,7 @@
                         },
                         {
                             "id": "5a16b9fffcdbcb0176308b34",
-                            "name": "Ops-Core FAST RAC 耳机",
+                            "name": "Ops-Core FAST RAC 耳机（黄褐色）",
                             "normalizedName": "ops-core-fast-rac-headset-tan",
                             "shortName": "RAC",
                             "width": 2,
@@ -311841,7 +311841,7 @@
                         },
                         {
                             "id": "5a154d5cfcdbcb001a3b00da",
-                            "name": "Ops-Core FAST XP High Cut helmet (Black)",
+                            "name": "Ops-Core FAST XP 高切头盔（黑色）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-black",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -311856,7 +311856,7 @@
                         },
                         {
                             "id": "5ac8d6885acfc400180ae7b0",
-                            "name": "Ops-Core FAST XP High Cut helmet (Urban Tan)",
+                            "name": "Ops-Core FAST XP 超级高切头盔（城市褐）",
                             "normalizedName": "ops-core-fast-xp-high-cut-helmet-urban-tan",
                             "shortName": "FAST XP",
                             "width": 2,
@@ -311899,7 +311899,7 @@
                         },
                         {
                             "id": "5aa7d03ae5b5b00016327db5",
-                            "name": "UNTAR头盔",
+                            "name": "USGI PASGT 头盔 (UNTAR)",
                             "normalizedName": "usgi-pasgt-helmet-untar",
                             "shortName": "UNTAR",
                             "width": 2,
@@ -312498,9 +312498,9 @@
                         },
                         {
                             "id": "5ea05cf85ad9772e6624305d",
-                            "name": "Tac-Kek Fast MT 头盔（不防弹的仿制品）",
+                            "name": "Tac-Kek FAST 头盔（不防弹的仿制品）",
                             "normalizedName": "tac-kek-fast-helmet-replica",
-                            "shortName": "TK Fast MT",
+                            "shortName": "TK FAST",
                             "width": 2,
                             "height": 2,
                             "types": [
@@ -312508,7 +312508,7 @@
                                 "wearable"
                             ],
                             "iconLink": "https://assets.tarkov.dev/5ea05cf85ad9772e6624305d-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_MT_helmet_(Replica)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tac-Kek_FAST_helmet_(Replica)"
                         },
                         {
                             "id": "5d6d3716a4b9361bc8618872",
@@ -313885,7 +313885,7 @@
                         },
                         {
                             "id": "661e52e29c8b4dadef008577",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（黑色）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把（黑色）",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-black",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -313894,11 +313894,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52e29c8b4dadef008577-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "661e53149c8b4dadef008579",
-                            "name": "TangoDown Stubby BGV-QDITI前握把（FDE）",
+                            "name": "TangoDown BGV-QDITI 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-bgv-qditi-vertical-foregrip-fde",
                             "shortName": "BGV-QDITI",
                             "width": 1,
@@ -313907,11 +313907,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e53149c8b4dadef008579-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_BGV-QDITI_vertical_foregrip"
                         },
                         {
                             "id": "558032614bdc2de7118b4585",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-black",
                             "shortName": "MK46K",
                             "width": 1,
@@ -313920,11 +313920,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/558032614bdc2de7118b4585-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Black)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157be86f77403c74b2bb6",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把 (FDE)",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-fde",
                             "shortName": "MK46K",
                             "width": 1,
@@ -313933,11 +313933,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157be86f77403c74b2bb6-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "58c157c886f774032749fb06",
-                            "name": "TangoDown Stubby BGV-MK46K 前握把（哑光灰）",
+                            "name": "TangoDown Stubby BGV-MK46K 垂直前握把（哑光灰）",
                             "normalizedName": "tangodown-stubby-bgv-mk46k-vertical-foregrip-stealth-grey",
                             "shortName": "MK46K",
                             "width": 1,
@@ -313946,11 +313946,11 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/58c157c886f774032749fb06-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip_(Stealth_Grey)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-MK46K_vertical_foregrip"
                         },
                         {
                             "id": "661e52415be02310ed07a07a",
-                            "name": "TangoDown Stubby BGV-QDK前握把（黑色）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把（黑色）",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-black",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -313963,7 +313963,7 @@
                         },
                         {
                             "id": "661e52b5b099f32c28003586",
-                            "name": "TangoDown Stubby BGV-QDK前握把（FDE）",
+                            "name": "TangoDown Stubby BGV-QDK 垂直前握把 (FDE)",
                             "normalizedName": "tangodown-stubby-bgv-qdk-vertical-foregrip-fde",
                             "shortName": "BGV-QDK",
                             "width": 1,
@@ -313972,7 +313972,7 @@
                                 "mods"
                             ],
                             "iconLink": "https://assets.tarkov.dev/661e52b5b099f32c28003586-icon.webp",
-                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip_(FDE)"
+                            "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TangoDown_Stubby_BGV-QDK_vertical_foregrip"
                         },
                         {
                             "id": "5f6340d3ca442212f4047eb2",
@@ -315423,7 +315423,7 @@
                             "id": "617130016c780c1e710c9a24",
                             "name": "HK417/G28 7.62x51 10发弹匣",
                             "normalizedName": "hk417g28-762x51-10-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -315436,7 +315436,7 @@
                             "id": "617131a4568c120fdd29482d",
                             "name": "HK417/G28 7.62x51 20发弹匣",
                             "normalizedName": "hk417g28-762x51-20-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 2,
                             "types": [
@@ -316476,7 +316476,7 @@
                         },
                         {
                             "id": "625ff3046d721f05d93bf2ee",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 11发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-11-shell-magazine",
                             "shortName": "M3x11",
                             "width": 3,
@@ -316489,7 +316489,7 @@
                         },
                         {
                             "id": "625ff31daaaa8c1130599f64",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 13发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-13-shell-magazine",
                             "shortName": "M3x13",
                             "width": 4,
@@ -316502,7 +316502,7 @@
                         },
                         {
                             "id": "625ff2eb9f5537057932257d",
-                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发容量弹匣",
+                            "name": "Benelli M3 Super 90 12铅径 Toni System 9发弹仓",
                             "normalizedName": "benelli-m3-super-90-12ga-toni-system-9-shell-magazine",
                             "shortName": "M3x9",
                             "width": 3,
@@ -318155,7 +318155,7 @@
                         },
                         {
                             "id": "58d39d3d86f77445bb794ae7",
-                            "name": "Aimpoint Micro瞄具基座",
+                            "name": "Aimpoint Micro 标准基座",
                             "normalizedName": "aimpoint-micro-standard-mount",
                             "shortName": "AMM",
                             "width": 1,
@@ -318168,7 +318168,7 @@
                         },
                         {
                             "id": "616554fe50224f204c1da2aa",
-                            "name": "Aimpoint Micro H-2瞄具基座",
+                            "name": "Aimpoint Micro H-2 标准基座",
                             "normalizedName": "aimpoint-micro-h-2-standard-mount",
                             "shortName": "H-2",
                             "width": 1,
@@ -318181,7 +318181,7 @@
                         },
                         {
                             "id": "5c7d55f52e221644f31bff6a",
-                            "name": "Aimpoint LRP COMP M4瞄具基座",
+                            "name": "Aimpoint CompM4/PRO LRP 基座",
                             "normalizedName": "aimpoint-compm4pro-lrp-mount",
                             "shortName": "LRP",
                             "width": 1,
@@ -318194,7 +318194,7 @@
                         },
                         {
                             "id": "616584766ef05c2ce828ef57",
-                            "name": "Aimpoint QRP2 CompM4/PRO反射式瞄具基座",
+                            "name": "Aimpoint CompM4/PRO QRP2 基座",
                             "normalizedName": "aimpoint-compm4pro-qrp2-mount",
                             "shortName": "QRP2",
                             "width": 1,
@@ -318740,7 +318740,7 @@
                         },
                         {
                             "id": "58d39b0386f77443380bf13c",
-                            "name": "Aimpoint Micro瞄具垫高器",
+                            "name": "Aimpoint Micro 增高座",
                             "normalizedName": "aimpoint-micro-spacer-high",
                             "shortName": "AMSH",
                             "width": 1,
@@ -318753,7 +318753,7 @@
                         },
                         {
                             "id": "5c7d560b2e22160bc12c6139",
-                            "name": "标准Aimpont瞄具垫高器",
+                            "name": "Aimpont 标准增高座",
                             "normalizedName": "aimpoint-standard-spacer",
                             "shortName": "AMSS",
                             "width": 1,
@@ -319494,7 +319494,7 @@
                         },
                         {
                             "id": "5d024f5cd7ad1a04a067e91a",
-                            "name": "Arbalet Patriot K+W基座",
+                            "name": "Arbalet Patriot K+W 莫辛步枪导轨基座",
                             "normalizedName": "mosin-rifle-arbalet-patriot-kw-rail-mount",
                             "shortName": "Patriot K+W",
                             "width": 1,
@@ -320898,9 +320898,9 @@
                         },
                         {
                             "id": "5fbb978207e8a97d1f0902d3",
-                            "name": "KRISS Vector Mk.5 模块化导轨",
+                            "name": "KRISS Vector MK5 模块化导轨",
                             "normalizedName": "kriss-vector-mk5-modular-rail",
-                            "shortName": "Mk.5",
+                            "shortName": "MK5",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -322164,7 +322164,7 @@
                             "id": "6529370c405a5f51dd023db8",
                             "name": "Magpul MOE SL-K AR-15 枪托（黄褐色）",
                             "normalizedName": "ar-15-magpul-moe-sl-k-buttstock-coyote-tan",
-                            "shortName": "MOE SL-K",
+                            "shortName": "SL-K",
                             "width": 2,
                             "height": 1,
                             "types": [
@@ -333619,7 +333619,7 @@
                         },
                         {
                             "id": "5c7954d52e221600106f4cc7",
-                            "name": "Gemtech One直接螺纹安装转接器",
+                            "name": "Gemtech ONE 直接螺纹接器",
                             "normalizedName": "gemtech-one-direct-thread-mount-adapter",
                             "shortName": "ONE转接器",
                             "width": 1,
@@ -333684,7 +333684,7 @@
                         },
                         {
                             "id": "5fc4b992187fea44d52edaa9",
-                            "name": "SilencerCo Omega 45k直螺纹转接器",
+                            "name": "SilencerCo Omega 45k 直接螺纹转接器",
                             "normalizedName": "silencerco-omega-45k-direct-thread-mount-adapter",
                             "shortName": "DT Omega",
                             "width": 1,
@@ -333697,7 +333697,7 @@
                         },
                         {
                             "id": "5fc4b97bab884124df0cd5e3",
-                            "name": "SilencerCo Omega 45k Piston转接器",
+                            "name": "SilencerCo Omega 45k 活塞接口转接器",
                             "normalizedName": "silencerco-omega-45k-piston-mount-adapter",
                             "shortName": "PM Omega",
                             "width": 1,
@@ -334768,7 +334768,7 @@
                         },
                         {
                             "id": "5de8f2d5b74cd90030650c72",
-                            "name": "B&T MP9 9x19毫米声音抑制器",
+                            "name": "B&T MP9 9x19 消音器",
                             "normalizedName": "mp9-9x19-sound-suppressor",
                             "shortName": "MP9",
                             "width": 2,
@@ -334936,7 +334936,7 @@
                         },
                         {
                             "id": "5ea17bbc09aa976f2e7a51cd",
-                            "name": "Surefire SOCOM556-RC2 5.56x45消音器",
+                            "name": "Surefire SOCOM556-RC2 5.56x45 消音器（深土色）",
                             "normalizedName": "surefire-socom556-rc2-556x45-sound-suppressor-dark-earth",
                             "shortName": "556-RC2",
                             "width": 2,
@@ -335612,9 +335612,9 @@
                         },
                         {
                             "id": "5c7d55de2e221644f31bff68",
-                            "name": "Aimpoint COMP M4反射式瞄具",
+                            "name": "Aimpoint Comp M4 反射式瞄具",
                             "normalizedName": "aimpoint-compm4-reflex-sight",
-                            "shortName": "COMP M4",
+                            "shortName": "CompM4",
                             "width": 1,
                             "height": 1,
                             "types": [
@@ -335781,7 +335781,7 @@
                         },
                         {
                             "id": "58d399e486f77442e0016fe7",
-                            "name": "Aimpoint Micro T-1反射式瞄具",
+                            "name": "Aimpoint Micro T-1 反射式瞄具",
                             "normalizedName": "aimpoint-micro-t-1-reflex-sight",
                             "shortName": "T-1",
                             "width": 1,
@@ -340652,7 +340652,7 @@
                         },
                         {
                             "id": "6abfb97d7cf98258c40ebf11",
-                            "name": "End of the Line",
+                            "name": "末路",
                             "normalizedName": "end-of-the-line"
                         },
                         {
@@ -349005,7 +349005,7 @@
                             "id": "617131a4568c120fdd29482d",
                             "name": "HK417/G28 7.62x51 20发弹匣",
                             "normalizedName": "hk417g28-762x51-20-round-magazine",
-                            "shortName": "417 762",
+                            "shortName": "417",
                             "width": 1,
                             "height": 2,
                             "types": [

@@ -30565,7 +30565,7 @@
                         {
                             "item": {
                                 "id": "6b21671305d1d1631b035372",
-                                "name": "GIAT FAMAS G2 5.56x45 assault rifle 默认",
+                                "name": "GIAT FAMAS G2 5.56x45 突击步枪 默认",
                                 "normalizedName": "giat-famas-g2-556x45-assault-rifle-default",
                                 "shortName": "FAMAS G2 默认",
                                 "width": 4,
@@ -30879,7 +30879,7 @@
                         {
                             "item": {
                                 "id": "6b216760fabd74b6d50ea808",
-                                "name": "HK G3 SEF 7.62x51 battle rifle 默认",
+                                "name": "HK G3 SEF 7.62x51 战斗步枪 默认",
                                 "normalizedName": "hk-g3-sef-762x51-battle-rifle-default",
                                 "shortName": "G3 默认",
                                 "width": 5,
