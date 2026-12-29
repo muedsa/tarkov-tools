@@ -566,6 +566,15 @@
                 "kappaRequired": false,
                 "count": 2,
                 "mixedItemsTask": false
+            },
+            {
+                "id": "6261483ac48e6c62a440fab7",
+                "name": "破镜重圆 - 软件",
+                "trader": "Mechanic",
+                "traderImageLink": "5a7c2eca46aef81a7ca2145d.webp",
+                "kappaRequired": false,
+                "count": 15,
+                "mixedItemsTask": false
             }
         ],
         "hideoutStations": []
