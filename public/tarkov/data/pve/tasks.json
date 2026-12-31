@@ -345387,53 +345387,18 @@
                             "normalizedName": "customs"
                         },
                         {
-                            "id": "6abfb97d7cf98258c40ebf11",
-                            "name": "末路",
-                            "normalizedName": "end-of-the-line"
-                        },
-                        {
                             "id": "6733700029c367a3d40b02af",
                             "name": "迷宫",
                             "normalizedName": "the-labyrinth"
+                        },
+                        {
+                            "id": "6abfb97d7cf98258c40ebf11",
+                            "name": "末路",
+                            "normalizedName": "end-of-the-line"
                         }
                     ],
                     "optional": false,
                     "zones": [
-                        {
-                            "id": "exit777",
-                            "map": {
-                                "id": "6abfb97d7cf98258c40ebf11"
-                            },
-                            "position": {
-                                "x": 7.13,
-                                "y": 26.49,
-                                "z": 18.31
-                            },
-                            "outline": [
-                                {
-                                    "x": 6.19,
-                                    "y": 25.49,
-                                    "z": 17.26
-                                },
-                                {
-                                    "x": 6.07,
-                                    "y": 25.49,
-                                    "z": 19.25
-                                },
-                                {
-                                    "x": 8.06,
-                                    "y": 25.49,
-                                    "z": 19.37
-                                },
-                                {
-                                    "x": 8.19,
-                                    "y": 25.49,
-                                    "z": 17.38
-                                }
-                            ],
-                            "top": 27.49,
-                            "bottom": 25.49
-                        },
                         {
                             "id": "exit777",
                             "map": {
@@ -345573,6 +345538,41 @@
                             ],
                             "top": 0.04,
                             "bottom": -2.96
+                        },
+                        {
+                            "id": "exit777",
+                            "map": {
+                                "id": "6abfb97d7cf98258c40ebf11"
+                            },
+                            "position": {
+                                "x": 7.13,
+                                "y": 26.49,
+                                "z": 18.31
+                            },
+                            "outline": [
+                                {
+                                    "x": 6.19,
+                                    "y": 25.49,
+                                    "z": 17.26
+                                },
+                                {
+                                    "x": 6.07,
+                                    "y": 25.49,
+                                    "z": 19.25
+                                },
+                                {
+                                    "x": 8.06,
+                                    "y": 25.49,
+                                    "z": 19.37
+                                },
+                                {
+                                    "x": 8.19,
+                                    "y": 25.49,
+                                    "z": 17.38
+                                }
+                            ],
+                            "top": 27.49,
+                            "bottom": 25.49
                         }
                     ],
                     "requiredKeys": null
