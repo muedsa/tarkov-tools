@@ -26378,7 +26378,18 @@
                         "imageLink": "https://assets.tarkov.dev/station-intelligence-center.png"
                     },
                     "level": 2,
-                    "taskUnlock": null,
+                    "taskUnlock": {
+                        "id": "6a88255e8636c03a2d09ba37",
+                        "name": "逐光而行 - 光之暗面",
+                        "normalizedName": "to-the-light-the-other-side",
+                        "taskImageLink": "https://assets.tarkov.dev/6a88255e8636c03a2d09ba37.webp",
+                        "trader": {
+                            "id": "5a7c2eca46aef81a7ca2145d",
+                            "name": "Mechanic",
+                            "normalizedName": "mechanic",
+                            "imageLink": "https://assets.tarkov.dev/5a7c2eca46aef81a7ca2145d.webp"
+                        }
+                    },
                     "duration": 39600,
                     "requiredQuestItems": [],
                     "requiredItems": [
@@ -27057,7 +27068,18 @@
                         "imageLink": "https://assets.tarkov.dev/station-intelligence-center.png"
                     },
                     "level": 2,
-                    "taskUnlock": null,
+                    "taskUnlock": {
+                        "id": "625d700cc48e6c62a440fab5",
+                        "name": "逐光而行 - 邂逅",
+                        "normalizedName": "to-the-light-getting-acquainted",
+                        "taskImageLink": "https://assets.tarkov.dev/625d700cc48e6c62a440fab5.webp",
+                        "trader": {
+                            "id": "5a7c2eca46aef81a7ca2145d",
+                            "name": "Mechanic",
+                            "normalizedName": "mechanic",
+                            "imageLink": "https://assets.tarkov.dev/5a7c2eca46aef81a7ca2145d.webp"
+                        }
+                    },
                     "duration": 7200,
                     "requiredQuestItems": [
                         {
